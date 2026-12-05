@@ -1,0 +1,33 @@
+# Beautiful Chaos
+
+Beautiful Chaos is a growing collection of interactive tools for statistics, data quality, and everyday decisions. Open a calculator, try the example or enter your own values, and explore the results in your browser.
+
+**[Open Beautiful Chaos](https://karaki93.github.io/beautiful-chaos/)**
+
+The first calculator you open may take a little longer while the browser loads the calculation engine. You can share the full collection or link directly to an individual app below.
+
+## Tests and study planning
+
+- [One-Sample T](https://karaki93.github.io/beautiful-chaos/apps/one-sample-t/) compares a sample mean with a reference value.
+- [Compare Two Means](https://karaki93.github.io/beautiful-chaos/apps/compare-two-means/) compares two groups or paired measurements.
+- [One-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/one-proportion-test/) compares a success rate with a target.
+- [Two-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-test/) compares two independent success rates.
+- [Two-Sample Mean Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-sample-mean-power-planner/) helps plan sample size and power for comparing means.
+- [Two-Proportion Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-power-planner/) helps plan sample size and power for comparing rates.
+
+## Data and distributions
+
+- [Data Doctor](https://karaki93.github.io/beautiful-chaos/apps/data-doctor/) checks a CSV for missing values and duplicate rows and previews fixes.
+- [Data Transformation Lab](https://karaki93.github.io/beautiful-chaos/apps/data-transformation-lab/) transforms a numeric column and shows how the distribution changes.
+- [Distribution Explorer](https://karaki93.github.io/beautiful-chaos/apps/distribution-explorer/) explores probabilities, cutoffs, and samples.
+- [Q–Q Plot Explorer](https://karaki93.github.io/beautiful-chaos/apps/q-q-plot-explorer/) compares the shape of a sample with a reference distribution or another sample.
+
+## Decisions and simulations
+
+- [Decision Lab](https://karaki93.github.io/beautiful-chaos/apps/decision-lab/) compares your options using the things that matter to you.
+- [Probability Playground](https://karaki93.github.io/beautiful-chaos/apps/probability-playground/) shows how repeated random trials build a distribution.
+- [Random Walk](https://karaki93.github.io/beautiful-chaos/apps/random-walk/) lets you replay random paths and explore where they end.
+
+## About this repository
+
+This repository holds the browser version of the apps, built with R Shiny and Shinylive. GitHub Actions publishes the site to GitHub Pages.
