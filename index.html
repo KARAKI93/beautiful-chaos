@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:var(--canvas);}</style>
+<link href="curio-ui-0.1.0/curio.css" rel="stylesheet" />
+<script src="curio-ui-0.1.0/curio.js"></script>
+  <title>Beautiful Chaos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="icon" href="curio-ui-0.1.0/observer.svg" type="image/svg+xml"/>
+  <script src="desk.js"></script>
+</head>
+<body>
+<a class="curio-skip" href="#curio-main">Skip to content</a>
+<header class="curio-topbar">
+  <div class="curio-frame curio-topbar-inner">
+    <a href="./" class="curio-brand-link">
+      <span class="curio-brand">
+        <img src="curio-ui-0.1.0/observer.svg" alt="" width="38" height="38"/>
+        <span>
+          Beautiful Chaos
+          <span class="curio-brand-dot">.</span>
+        </span>
+      </span>
+    </a>
+    <div class="curio-topbar-actions">
+      <button type="button" class="curio-button curio-theme" id="curio-theme">Light theme</button>
+    </div>
+  </div>
+</header>
+<main id="curio-main" class="curio-frame" tabindex="-1">
+  <div class="curio-desk">
+    <section class="curio-hero" aria-labelledby="desk-title">
+      <div>
+        <h1 id="desk-title">
+          Beautiful 
+          <em>Chaos</em>
+        </h1>
+        <p>Order is overrated. Clarity isn't.</p>
+        <a class="curio-button curio-button-primary" href="#desk-search">Explore apps ↓</a>
+      </div>
+      <div class="curio-hero-art" aria-hidden="true">
+        <img src="curio-ui-0.1.0/observer.svg" alt="" width="210" height="210"/>
+      </div>
+    </section>
+    <section class="curio-library" aria-labelledby="desk-apps">
+      <h2 id="desk-apps">App library</h2>
+      <div class="curio-filters">
+        <label>
+          <span>Search apps</span>
+          <input id="desk-search" type="search" autocomplete="off" placeholder="Name, method or topic"/>
+        </label>
+        <label>
+          <span>Category</span>
+          <select id="desk-category">
+            <option value="">All categories</option>
+            <option>Data</option>
+            <option>Data quality</option>
+            <option>Everyday</option>
+            <option>Experiments</option>
+            <option>Learning</option>
+            <option>Statistics</option>
+          </select>
+        </label>
+        <button type="button" id="desk-favorites" class="curio-button curio-favorites-filter" aria-pressed="false">Favorites</button>
+      </div>
+      <p id="desk-count" class="curio-filter-count" role="status">13 apps</p>
+      <div class="curio-app-grid">
+        <article class="curio-app-card" data-slug="compare-two-means" data-category="Statistics" data-search="Compare Two Means compare-two-means Choose a Welch, pooled or paired t test for your study design and inspect the estimated difference. Statistics welch student t paired pooled independent groups confidence interval">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">Δ</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Compare Two Means</h3>
+          <p>Choose a Welch, pooled or paired t test for your study design and inspect the estimated difference.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/compare-two-means/" aria-label="Open Compare Two Means">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Compare Two Means" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="data-doctor" data-category="Data" data-search="Data Doctor data-doctor Inspect CSV gaps, repeated rows and co-missing patterns. Preview and export deliberate fixes. Data csv missingness data quality duplicates median">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">✚</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Data Doctor</h3>
+          <p>Inspect CSV gaps, repeated rows and co-missing patterns. Preview and export deliberate fixes.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/data-doctor/" aria-label="Open Data Doctor">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Data Doctor" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="data-transformation-lab" data-category="Data quality" data-search="Data Transformation Lab data-transformation-lab Transform a numeric column, compare its shape and export a traceable copy. Data quality transformation Box-Cox standardization CSV">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">↗</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Data Transformation Lab</h3>
+          <p>Transform a numeric column, compare its shape and export a traceable copy.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/data-transformation-lab/" aria-label="Open Data Transformation Lab">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Data Transformation Lab" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="decision-lab" data-category="Everyday" data-search="Decision Lab decision-lab Compare two options and see which changes in priorities could flip the lead. Everyday decisions weighted scoring sensitivity tradeoffs">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">◇</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Decision Lab</h3>
+          <p>Compare two options and see which changes in priorities could flip the lead.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/decision-lab/" aria-label="Open Decision Lab">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Decision Lab" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="distribution-explorer" data-category="Statistics" data-search="Distribution Explorer distribution-explorer Explore probability curves, cutoffs and seeded samples for five common distributions. Statistics probability percentile normal binomial Poisson CDF">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∿</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Distribution Explorer</h3>
+          <p>Explore probability curves, cutoffs and seeded samples for five common distributions.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/distribution-explorer/" aria-label="Open Distribution Explorer">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Distribution Explorer" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="one-proportion-test" data-category="Statistics" data-search="One-Proportion Test one-proportion-test Compare a success rate with a target using exact binomial or score inference. Statistics binomial confidence interval score proportion Wilson">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">%</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>One-Proportion Test</h3>
+          <p>Compare a success rate with a target using exact binomial or score inference.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/one-proportion-test/" aria-label="Open One-Proportion Test">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite One-Proportion Test" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="one-sample-t" data-category="Statistics" data-search="One-Sample T one-sample-t Test a sample mean against a reference using summary statistics or pasted observations. Statistics one sample student t confidence interval mean inference">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">t</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>One-Sample T</h3>
+          <p>Test a sample mean against a reference using summary statistics or pasted observations.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/one-sample-t/" aria-label="Open One-Sample T">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite One-Sample T" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="probability-playground" data-category="Learning" data-search="Probability Playground probability-playground Run a seeded Galton board and compare simulated bins against the exact distribution. Learning Galton board simulation binomial Phaser sampling">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">⋱</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Probability Playground</h3>
+          <p>Run a seeded Galton board and compare simulated bins against the exact distribution.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/probability-playground/" aria-label="Open Probability Playground">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Probability Playground" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="q-q-plot-explorer" data-category="Statistics" data-search="Q–Q Plot Explorer q-q-plot-explorer Compare the shape of your data with a distribution or another sample. Statistics Q–Q quantiles fit diagnostics">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∴</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Q–Q Plot Explorer</h3>
+          <p>Compare the shape of your data with a distribution or another sample.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/q-q-plot-explorer/" aria-label="Open Q–Q Plot Explorer">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Q–Q Plot Explorer" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="random-walk" data-category="Experiments" data-search="Random Walk random-walk Replay a seeded path and compare simulated endpoints with exact probabilities. Experiments simulation stochastic seed random walk">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">⇝</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Random Walk</h3>
+          <p>Replay a seeded path and compare simulated endpoints with exact probabilities.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/random-walk/" aria-label="Open Random Walk">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Random Walk" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="two-proportion-power-planner" data-category="Statistics" data-search="Two-Proportion Power Planner two-proportion-power-planner Plan sample size or power for a difference between two independent success rates. Statistics power sample size allocation A/B proportion">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">n</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Two-Proportion Power Planner</h3>
+          <p>Plan sample size or power for a difference between two independent success rates.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/two-proportion-power-planner/" aria-label="Open Two-Proportion Power Planner">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Two-Proportion Power Planner" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="two-proportion-test" data-category="Statistics" data-search="Two-Proportion Test two-proportion-test Compare two independent success rates using counts or 0/1 outcomes. Statistics proportion difference A/B score test">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">%</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Two-Proportion Test</h3>
+          <p>Compare two independent success rates using counts or 0/1 outcomes.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/two-proportion-test/" aria-label="Open Two-Proportion Test">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Two-Proportion Test" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+        <article class="curio-app-card" data-slug="two-sample-mean-power-planner" data-category="Statistics" data-search="Two-Sample Mean Power Planner two-sample-mean-power-planner Plan sample sizes, power, effect size or alpha for an independent pooled t test. Statistics power sample size effect size alpha allocation">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">↗</span>
+            <span class="curio-card-status">verified</span>
+          </div>
+          <h3>Two-Sample Mean Power Planner</h3>
+          <p>Plan sample sizes, power, effect size or alpha for an independent pooled t test.</p>
+          <div class="curio-actions">
+            <a class="curio-button" href="./apps/two-sample-mean-power-planner/" aria-label="Open Two-Sample Mean Power Planner">Open ↗</a>
+            <button type="button" class="curio-button curio-favorite" aria-label="Favorite Two-Sample Mean Power Planner" aria-pressed="false">
+              <span aria-hidden="true">☆</span>
+            </button>
+          </div>
+        </article>
+      </div>
+      <p id="desk-empty" class="curio-empty" hidden>No apps match. Try another search or category.</p>
+    </section>
+  </div>
+</main>
+<footer class="curio-frame curio-footer">
+  <span>Beautiful Chaos</span>
+</footer>
+</body>
+</html>
