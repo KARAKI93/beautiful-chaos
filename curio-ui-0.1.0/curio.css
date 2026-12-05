@@ -213,6 +213,7 @@ p { margin: 0 0 12px; }
   .curio-intro { padding-top: 25px; }
   .curio-topbar-inner { min-height: 60px; }
   .curio-topbar-actions { gap: 8px; }
+  .curio-brand { gap: 8px; font-size: 1.12rem; line-height: 1.15; }
   .curio-hero { padding-block: 22px; grid-template-columns: 1fr; gap: 6px; }
   .curio-hero-art { min-height: 100px; max-width: 150px; width: 100%; justify-self: center; }
   .curio-hero-art img { max-width: 102px; }
