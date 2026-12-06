@@ -2,6 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const search = document.querySelector("#desk-search");
   const category = document.querySelector("#desk-category");
   const favoriteFilter = document.querySelector("#desk-favorites");
+  const upcoming = document.querySelector("#desk-upcoming");
   const cards = [...document.querySelectorAll(".curio-app-card")];
   let favorites = new Set();
 
@@ -14,20 +15,26 @@ document.addEventListener("DOMContentLoaded", () => {
     const tokens = search.value.trim().toLowerCase().split(/\s+/);
     const onlyFavorites = favoriteFilter.getAttribute("aria-pressed") === "true";
     let visible = 0;
+    let comingSoon = 0;
     for (const card of cards) {
+      const planned = card.hasAttribute("data-coming-soon");
       const match =
         tokens.every((term) => card.dataset.search.toLowerCase().includes(term)) &&
         (!category.value || category.value === card.dataset.category) &&
-        (!onlyFavorites || favorites.has(card.dataset.slug));
+        (!onlyFavorites || (!planned && favorites.has(card.dataset.slug)));
       card.hidden = !match;
-      if (match) visible += 1;
+      if (match && planned) comingSoon += 1;
+      if (match && !planned) visible += 1;
     }
-    document.querySelector("#desk-count").textContent = visible + (visible === 1 ? " app" : " apps");
-    document.querySelector("#desk-empty").hidden = visible !== 0;
+    document.querySelector("#desk-count").textContent = visible + (visible === 1 ? " app" : " apps") +
+      (comingSoon ? " · " + comingSoon + " coming soon" : "");
+    document.querySelector("#desk-empty").hidden = visible + comingSoon !== 0;
+    if (upcoming) upcoming.hidden = comingSoon === 0;
   }
 
   for (const card of cards) {
     const button = card.querySelector(".curio-favorite");
+    if (!button) continue;
     const slug = card.dataset.slug;
     function reflectFavorite() {
       const active = favorites.has(slug);

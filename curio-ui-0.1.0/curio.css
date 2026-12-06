@@ -199,6 +199,7 @@ p { margin: 0 0 12px; }
 .curio-card-top { display: flex; align-items: center; gap: 8px; }
 .curio-card-mark { display: grid; place-items: center; background: var(--result-bg); border: 1px solid var(--result-line); border-radius: 12px; width: 44px; height: 44px; font-size: 1.3rem; color: var(--purple); }
 .curio-card-status { font: 700 .74rem/1.2 var(--mono); color: var(--cyan); text-transform: uppercase; }
+.curio-app-card[data-coming-soon] .curio-card-status { color: var(--purple); }
 .curio-favorite { min-width: 44px; font-size: 1.1rem; }
 .curio-favorite[aria-pressed="true"], .curio-favorites-filter[aria-pressed="true"] { border-color: var(--purple); color: var(--purple); }
 .curio-empty { padding: 16px 0; color: var(--muted); }
