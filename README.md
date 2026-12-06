@@ -12,6 +12,7 @@ The first calculator you open may take a little longer while the browser loads t
 - [Compare Two Means](https://karaki93.github.io/beautiful-chaos/apps/compare-two-means/) compares two groups or paired measurements.
 - [One-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/one-proportion-test/) compares a success rate with a target.
 - [Two-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-test/) compares two independent success rates.
+- [Chi-Square Independence Test](https://karaki93.github.io/beautiful-chaos/apps/chi-square-independence-test/) explores whether two categorical variables are associated and which counts differ from expectations.
 - [Two-Sample Mean Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-sample-mean-power-planner/) helps plan sample size and power for comparing means.
 - [Two-Proportion Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-power-planner/) helps plan sample size and power for comparing rates.
 
