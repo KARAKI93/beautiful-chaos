@@ -23,6 +23,7 @@ The first calculator you open may take a little longer while the browser loads t
 - [Data Transformation Lab](https://karaki93.github.io/beautiful-chaos/apps/data-transformation-lab/) transforms a numeric column and shows how the distribution changes.
 - [Distribution Explorer](https://karaki93.github.io/beautiful-chaos/apps/distribution-explorer/) explores probabilities, cutoffs, and samples.
 - [Q–Q Plot Explorer](https://karaki93.github.io/beautiful-chaos/apps/q-q-plot-explorer/) compares the shape of a sample with a reference distribution or another sample.
+- [Reliability Studio](https://karaki93.github.io/beautiful-chaos/apps/reliability-studio/) estimates Cronbach’s alpha and shows how the items in a questionnaire scale work together.
 
 ## Decisions and simulations
 
