@@ -31,6 +31,13 @@ The first calculator you open may take a little longer while the browser loads t
 - [Probability Playground](https://karaki93.github.io/beautiful-chaos/apps/probability-playground/) shows how repeated random trials build a distribution.
 - [Random Walk](https://karaki93.github.io/beautiful-chaos/apps/random-walk/) lets you replay random paths and explore where they end.
 
+## Planning, writing, and design
+
+- [Focus Sprint](https://karaki93.github.io/beautiful-chaos/apps/pomodoro/) plans focus and break intervals and runs a timer in your browser.
+- [Word & Character Counter](https://karaki93.github.io/beautiful-chaos/apps/word-counter/) counts words, characters and whitespace as you type or paste.
+- [Contrast Check](https://karaki93.github.io/beautiful-chaos/apps/contrast-ratio/) previews text and background colors and checks WCAG contrast targets.
+
+
 ## About this repository
 
 This repository holds the browser version of the apps, built with R Shiny and Shinylive. GitHub Actions publishes the site to GitHub Pages.
