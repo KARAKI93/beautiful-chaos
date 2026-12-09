@@ -37,7 +37,10 @@
           <em>Chaos</em>
         </h1>
         <p>Order is overrated. Clarity isn't.</p>
-        <a class="curio-button curio-button-primary" href="#desk-search">Explore apps ↓</a>
+        <div class="curio-actions">
+          <a class="curio-button curio-button-primary" href="#desk-search">Explore apps ↓</a>
+          <a id="desk-roadmap-link" class="curio-button" href="#desk-upcoming">Coming soon ↓</a>
+        </div>
       </div>
       <div class="curio-hero-art" aria-hidden="true">
         <img src="curio-ui-0.1.0/observer.svg" alt="" width="210" height="210"/>
@@ -60,13 +63,18 @@
             <option>Everyday</option>
             <option>Experiments</option>
             <option>Learning</option>
+            <option>Money</option>
             <option>Planning</option>
             <option>Statistics</option>
+            <option>Tech</option>
           </select>
         </label>
         <button type="button" id="desk-favorites" class="curio-button curio-favorites-filter" aria-pressed="false">Favorites</button>
       </div>
-      <p id="desk-count" class="curio-filter-count" role="status">22 apps</p>
+      <p id="desk-count" class="curio-filter-count" role="status">
+        22 apps
+         · 148 coming soon
+      </p>
       <div class="curio-app-grid">
         <article class="curio-app-card" data-slug="aspect-fit" data-category="Creative" data-search="Aspect Ratio aspect-fit Find the height for a new width and preview the shape at your chosen aspect ratio. Creative design dimensions pixels aspect ratio CSS">
           <div class="curio-card-top">
@@ -356,6 +364,1195 @@
         </article>
       </div>
       <p id="desk-empty" class="curio-empty" hidden>No apps match. Try another search or category.</p>
+    </section>
+    <section id="desk-upcoming" class="curio-library" tabindex="-1" aria-labelledby="desk-upcoming-title">
+      <h2 id="desk-upcoming-title">Coming soon</h2>
+      <div class="curio-app-grid">
+        <article class="curio-app-card" data-slug="split-bill" data-category="Everyday" data-coming-soon="" data-search="Bill Splitter split-bill Divide a bill fairly between friends. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧾</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Bill Splitter</h3>
+          <p>Divide a bill fairly between friends.</p>
+        </article>
+        <article class="curio-app-card" data-slug="unit-price" data-category="Everyday" data-coming-soon="" data-search="Unit Price Detective unit-price See which package is actually cheaper. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🛒</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Unit Price Detective</h3>
+          <p>See which package is actually cheaper.</p>
+        </article>
+        <article class="curio-app-card" data-slug="work-time" data-category="Planning" data-coming-soon="" data-search="Work Hours work-time Subtract breaks from a shift. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🕘</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Work Hours</h3>
+          <p>Subtract breaks from a shift.</p>
+        </article>
+        <article class="curio-app-card" data-slug="minmax" data-category="Data" data-coming-soon="" data-search="0–1 Scaler minmax Rescale a value to the unit interval. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📏</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>0–1 Scaler</h3>
+          <p>Rescale a value to the unit interval.</p>
+        </article>
+        <article class="curio-app-card" data-slug="a-b-test-sample-size-planner" data-category="Statistics" data-coming-soon="" data-search="A/B Test Sample Size Planner a-b-test-sample-size-planner Plan sample size for conversion lift with baseline rate, minimum effect, alpha and power. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>A/B Test Sample Size Planner</h3>
+          <p>Plan sample size for conversion lift with baseline rate, minimum effect, alpha and power.</p>
+        </article>
+        <article class="curio-app-card" data-slug="acf-pacf-explorer" data-category="Statistics" data-coming-soon="" data-search="ACF/PACF Explorer acf-pacf-explorer Compute sample autocorrelation and partial autocorrelation with lags and confidence bands. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>ACF/PACF Explorer</h3>
+          <p>Compute sample autocorrelation and partial autocorrelation with lags and confidence bands.</p>
+        </article>
+        <article class="curio-app-card" data-slug="age-in-days" data-category="Everyday" data-coming-soon="" data-search="Age in Days age-in-days See how many days you&#39;ve been around. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎂</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Age in Days</h3>
+          <p>See how many days you've been around.</p>
+        </article>
+        <article class="curio-app-card" data-slug="cagr" data-category="Data" data-coming-soon="" data-search="Annual Growth cagr Convert cumulative growth into an annual rate. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🌿</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Annual Growth</h3>
+          <p>Convert cumulative growth into an annual rate.</p>
+        </article>
+        <article class="curio-app-card" data-slug="anova-lab" data-category="Statistics" data-coming-soon="" data-search="ANOVA Lab anova-lab Compare group means across one-way, two-way, repeated-measures, and covariate-adjusted designs. Statistics One-Way ANOVA Lab Two-Way ANOVA Explorer Repeated-Measures ANOVA Lab ANCOVA Explorer coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>ANOVA Lab</h3>
+          <p>Compare group means across one-way, two-way, repeated-measures, and covariate-adjusted designs.</p>
+        </article>
+        <article class="curio-app-card" data-slug="anova-power-planner" data-category="Statistics" data-coming-soon="" data-search="ANOVA Power Planner anova-power-planner Estimate balanced one-way ANOVA power for k groups and Cohen&#39;s f. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>ANOVA Power Planner</h3>
+          <p>Estimate balanced one-way ANOVA power for k groups and Cohen's f.</p>
+        </article>
+        <article class="curio-app-card" data-slug="api-capacity" data-category="Tech" data-coming-soon="" data-search="API Capacity api-capacity Estimate workload from calls per minute. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🚦</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>API Capacity</h3>
+          <p>Estimate workload from calls per minute.</p>
+        </article>
+        <article class="curio-app-card" data-slug="uptime-sla" data-category="Tech" data-coming-soon="" data-search="Availability Budget uptime-sla Convert an uptime target into downtime allowance. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🟢</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Availability Budget</h3>
+          <p>Convert an uptime target into downtime allowance.</p>
+        </article>
+        <article class="curio-app-card" data-slug="bartlett-sphericity-test" data-category="Statistics" data-coming-soon="" data-search="Bartlett Sphericity Test bartlett-sphericity-test Test whether a correlation matrix differs from identity for factor analysis. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Bartlett Sphericity Test</h3>
+          <p>Test whether a correlation matrix differs from identity for factor analysis.</p>
+        </article>
+        <article class="curio-app-card" data-slug="bayes-update" data-category="Statistics" data-coming-soon="" data-search="Bayes Update bayes-update Update a probability after a positive test. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧠</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Bayes Update</h3>
+          <p>Update a probability after a positive test.</p>
+        </article>
+        <article class="curio-app-card" data-slug="bayesian-proportion-updater" data-category="Statistics" data-coming-soon="" data-search="Bayesian Proportion Updater bayesian-proportion-updater Update Beta prior with binomial successes/failures and report posterior credible interval. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Bayesian Proportion Updater</h3>
+          <p>Update Beta prior with binomial successes/failures and report posterior credible interval.</p>
+        </article>
+        <article class="curio-app-card" data-slug="binary-decimal" data-category="Tech" data-coming-soon="" data-search="Binary Decoder binary-decimal Convert a binary string into decimal. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">1️⃣</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Binary Decoder</h3>
+          <p>Convert a binary string into decimal.</p>
+        </article>
+        <article class="curio-app-card" data-slug="decimal-binary" data-category="Tech" data-coming-soon="" data-search="Binary Encoder decimal-binary Turn a decimal integer into binary. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">0️⃣</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Binary Encoder</h3>
+          <p>Turn a decimal integer into binary.</p>
+        </article>
+        <article class="curio-app-card" data-slug="bootstrap-hypothesis-test" data-category="Statistics" data-coming-soon="" data-search="Bootstrap Hypothesis Test bootstrap-hypothesis-test Construct a hypothesis-test bootstrap with an explicit null-enforcing resampling scheme. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Bootstrap Hypothesis Test</h3>
+          <p>Construct a hypothesis-test bootstrap with an explicit null-enforcing resampling scheme.</p>
+        </article>
+        <article class="curio-app-card" data-slug="bootstrap-summary-explorer" data-category="Statistics" data-coming-soon="" data-search="Bootstrap Summary Explorer bootstrap-summary-explorer Resample observations with replacement and estimate sampling variability, bias and percentile/BCa intervals. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Bootstrap Summary Explorer</h3>
+          <p>Resample observations with replacement and estimate sampling variability, bias and percentile/BCa intervals.</p>
+        </article>
+        <article class="curio-app-card" data-slug="break-even" data-category="Money" data-coming-soon="" data-search="Break-even Point break-even Find how many sales recover fixed costs. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎯</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Break-even Point</h3>
+          <p>Find how many sales recover fixed costs.</p>
+        </article>
+        <article class="curio-app-card" data-slug="mean-median" data-category="Data" data-coming-soon="" data-search="Center Finder mean-median Compare average and middle value. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📐</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Center Finder</h3>
+          <p>Compare average and middle value.</p>
+        </article>
+        <article class="curio-app-card" data-slug="chance-lab" data-category="Learning" data-coming-soon="" data-search="Chance Lab chance-lab Simulate repeated coin flips and see how the observed proportion changes with more trials. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">◆</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Chance Lab</h3>
+          <p>Simulate repeated coin flips and see how the observed proportion changes with more trials.</p>
+        </article>
+        <article class="curio-app-card" data-slug="percentage-change" data-category="Everyday" data-coming-soon="" data-search="Change Compass percentage-change Measure a rise or fall from the starting point. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📈</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Change Compass</h3>
+          <p>Measure a rise or fall from the starting point.</p>
+        </article>
+        <article class="curio-app-card" data-slug="chi-square-goodness-of-fit-test" data-category="Statistics" data-coming-soon="" data-search="Chi-Square Goodness-of-Fit Test chi-square-goodness-of-fit-test Compare observed category counts to declared expected probabilities. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Chi-Square Goodness-of-Fit Test</h3>
+          <p>Compare observed category counts to declared expected probabilities.</p>
+        </article>
+        <article class="curio-app-card" data-slug="cluster-quest" data-category="Experiments" data-coming-soon="" data-search="Cluster Quest cluster-quest Look for hidden groups in noisy data and compare your choices with the generated clusters. Experiments  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">◈</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Cluster Quest</h3>
+          <p>Look for hidden groups in noisy data and compare your choices with the generated clusters.</p>
+        </article>
+        <article class="curio-app-card" data-slug="cohen-kappa-agreement" data-category="Statistics" data-coming-soon="" data-search="Cohen Kappa Agreement cohen-kappa-agreement Compute observed agreement and chance-corrected Cohen kappa for two raters. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Cohen Kappa Agreement</h3>
+          <p>Compute observed agreement and chance-corrected Cohen kappa for two raters.</p>
+        </article>
+        <article class="curio-app-card" data-slug="coin-probability" data-category="Learning" data-coming-soon="" data-search="Coin Streak coin-probability Find the chance of an all-heads streak. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🪙</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Coin Streak</h3>
+          <p>Find the chance of an all-heads streak.</p>
+        </article>
+        <article class="curio-app-card" data-slug="competing-risks-explorer" data-category="Statistics" data-coming-soon="" data-search="Competing Risks Explorer competing-risks-explorer Estimate cumulative incidence by event type under competing events. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Competing Risks Explorer</h3>
+          <p>Estimate cumulative incidence by event type under competing events.</p>
+        </article>
+        <article class="curio-app-card" data-slug="correlation" data-category="Data" data-coming-soon="" data-search="Correlation Lens correlation Explore a linear relationship between two series. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔗</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Correlation Lens</h3>
+          <p>Explore a linear relationship between two series.</p>
+        </article>
+        <article class="curio-app-card" data-slug="correlation-power-planner" data-category="Statistics" data-coming-soon="" data-search="Correlation Power Planner correlation-power-planner Compute sample size/power for testing Pearson correlation under a declared alternative. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Correlation Power Planner</h3>
+          <p>Compute sample size/power for testing Pearson correlation under a declared alternative.</p>
+        </article>
+        <article class="curio-app-card" data-slug="correlation-studio" data-category="Statistics" data-coming-soon="" data-search="Correlation Studio correlation-studio Explore rank correlations and measure how associations change when you account for other variables. Statistics Spearman Correlation Explorer Kendall Correlation Explorer Partial Correlation Calculator coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Correlation Studio</h3>
+          <p>Explore rank correlations and measure how associations change when you account for other variables.</p>
+        </article>
+        <article class="curio-app-card" data-slug="data-summary" data-category="Statistics" data-coming-soon="" data-search="Data Summary data-summary Summarize groups, calculate weighted statistics, and build frequency tables. Statistics Weighted Statistics Group Summary Comparator Frequency Table Builder coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Data Summary</h3>
+          <p>Summarize groups, calculate weighted statistics, and build frequency tables.</p>
+        </article>
+        <article class="curio-app-card" data-slug="days-apart" data-category="Everyday" data-coming-soon="" data-search="Date Distance days-apart Count days between two dates. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📅</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Date Distance</h3>
+          <p>Count days between two dates.</p>
+        </article>
+        <article class="curio-app-card" data-slug="debt-payoff" data-category="Money" data-coming-soon="" data-search="Debt Countdown debt-payoff Estimate time to repay a fixed debt. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📉</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Debt Countdown</h3>
+          <p>Estimate time to repay a fixed debt.</p>
+        </article>
+        <article class="curio-app-card" data-slug="dice-probability" data-category="Learning" data-coming-soon="" data-search="Dice Odds dice-probability See the chance of rolling a given face. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎲</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Dice Odds</h3>
+          <p>See the chance of rolling a given face.</p>
+        </article>
+        <article class="curio-app-card" data-slug="difference-in-differences-explorer" data-category="Statistics" data-coming-soon="" data-search="Difference-in-Differences Explorer difference-in-differences-explorer Estimate a 2×2 DiD effect and show pretrends, contrasts, and uncertainty. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Difference-in-Differences Explorer</h3>
+          <p>Estimate a 2×2 DiD effect and show pretrends, contrasts, and uncertainty.</p>
+        </article>
+        <article class="curio-app-card" data-slug="discriminant-analysis-explorer" data-category="Statistics" data-coming-soon="" data-search="Discriminant Analysis Explorer discriminant-analysis-explorer Fit LDA for supervised classification with separated training/test data. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Discriminant Analysis Explorer</h3>
+          <p>Fit LDA for supervised classification with separated training/test data.</p>
+        </article>
+        <article class="curio-app-card" data-slug="distribution-shape-explorer" data-category="Statistics" data-coming-soon="" data-search="Distribution Shape Explorer distribution-shape-explorer Summarize skewness, tail weight, quantiles and unimodality clues from a numeric sample. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Distribution Shape Explorer</h3>
+          <p>Summarize skewness, tail weight, quantiles and unimodality clues from a numeric sample.</p>
+        </article>
+        <article class="curio-app-card" data-slug="download-clock" data-category="Tech" data-coming-soon="" data-search="Download Time download-clock Estimate transfer time from file size and network speed. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📥</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Download Time</h3>
+          <p>Estimate transfer time from file size and network speed.</p>
+        </article>
+        <article class="curio-app-card" data-slug="cohens-d" data-category="Statistics" data-coming-soon="" data-search="Effect Size D cohens-d Standardize a difference between two means. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">💡</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Effect Size D</h3>
+          <p>Standardize a difference between two means.</p>
+        </article>
+        <article class="curio-app-card" data-slug="emergency-buffer" data-category="Money" data-coming-soon="" data-search="Emergency Fund emergency-buffer Calculate a cash safety buffer. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🛟</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Emergency Fund</h3>
+          <p>Calculate a cash safety buffer.</p>
+        </article>
+        <article class="curio-app-card" data-slug="equivalence-tost-explorer" data-category="Statistics" data-coming-soon="" data-search="Equivalence TOST Explorer equivalence-tost-explorer Test whether an effect lies within symmetric or asymmetric equivalence bounds. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Equivalence TOST Explorer</h3>
+          <p>Test whether an effect lies within symmetric or asymmetric equivalence bounds.</p>
+        </article>
+        <article class="curio-app-card" data-slug="exploratory-factor-analysis-lab" data-category="Statistics" data-coming-soon="" data-search="Exploratory Factor Analysis Lab exploratory-factor-analysis-lab Estimate latent factors with selectable extraction and rotation. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Exploratory Factor Analysis Lab</h3>
+          <p>Estimate latent factors with selectable extraction and rotation.</p>
+        </article>
+        <article class="curio-app-card" data-slug="factorial" data-category="Learning" data-coming-soon="" data-search="Factorial Fun factorial Multiply the integers from 1 to n. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔢</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Factorial Fun</h3>
+          <p>Multiply the integers from 1 to n.</p>
+        </article>
+        <article class="curio-app-card" data-slug="fibonacci" data-category="Learning" data-coming-soon="" data-search="Fibonacci Explorer fibonacci Find the nth Fibonacci number. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🐚</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Fibonacci Explorer</h3>
+          <p>Find the nth Fibonacci number.</p>
+        </article>
+        <article class="curio-app-card" data-slug="fisher-exact-test" data-category="Statistics" data-coming-soon="" data-search="Fisher Exact Test fisher-exact-test Compute exact contingency-table association p-value, primarily 2×2, with odds ratio where supported. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Fisher Exact Test</h3>
+          <p>Compute exact contingency-table association p-value, primarily 2×2, with odds ratio where supported.</p>
+        </article>
+        <article class="curio-app-card" data-slug="five-number" data-category="Data" data-coming-soon="" data-search="Five-number Story five-number Summarize spread and central tendency. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📦</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Five-number Story</h3>
+          <p>Summarize spread and central tendency.</p>
+        </article>
+        <article class="curio-app-card" data-slug="flashcard" data-category="Learning" data-coming-soon="" data-search="Flashcard Picker flashcard Pick a prompt at random from your deck. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🃏</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Flashcard Picker</h3>
+          <p>Pick a prompt at random from your deck.</p>
+        </article>
+        <article class="curio-app-card" data-slug="focus-efficiency" data-category="Planning" data-coming-soon="" data-search="Focus Ratio focus-efficiency Compare focused work with total work time. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎧</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Focus Ratio</h3>
+          <p>Compare focused work with total work time.</p>
+        </article>
+        <article class="curio-app-card" data-slug="forecast-accuracy-comparator" data-category="Statistics" data-coming-soon="" data-search="Forecast Accuracy Comparator forecast-accuracy-comparator Compare forecasts on the SAME held-out time indices with MAE/RMSE/MASE and optional sMAPE. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Forecast Accuracy Comparator</h3>
+          <p>Compare forecasts on the SAME held-out time indices with MAE/RMSE/MASE and optional sMAPE.</p>
+        </article>
+        <article class="curio-app-card" data-slug="forecast-studio" data-category="Statistics" data-coming-soon="" data-search="Forecast Studio forecast-studio Explore seasonal baselines, ARIMA, and exponential smoothing for time series. Statistics Seasonal Naive Forecast ARIMA Playground ETS Forecast Explorer coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Forecast Studio</h3>
+          <p>Explore seasonal baselines, ARIMA, and exponential smoothing for time series.</p>
+        </article>
+        <article class="curio-app-card" data-slug="fraction-percent" data-category="Learning" data-coming-soon="" data-search="Fraction Converter fraction-percent Convert a fraction to a decimal and percentage. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">➗</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Fraction Converter</h3>
+          <p>Convert a fraction to a decimal and percentage.</p>
+        </article>
+        <article class="curio-app-card" data-slug="freelance-target" data-category="Money" data-coming-soon="" data-search="Freelance Rate freelance-target Estimate an hourly rate from an income goal. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">💼</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Freelance Rate</h3>
+          <p>Estimate an hourly rate from an income goal.</p>
+        </article>
+        <article class="curio-app-card" data-slug="fuel-cost" data-category="Everyday" data-coming-soon="" data-search="Fuel Trip fuel-cost Estimate the fuel cost of a journey. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🚗</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Fuel Trip</h3>
+          <p>Estimate the fuel cost of a journey.</p>
+        </article>
+        <article class="curio-app-card" data-slug="futurecast" data-category="Planning" data-coming-soon="" data-search="Futurecast futurecast Explore how a starting value and recurring contributions might change under different growth assumptions. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">◷</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Futurecast</h3>
+          <p>Explore how a starting value and recurring contributions might change under different growth assumptions.</p>
+        </article>
+        <article class="curio-app-card" data-slug="saving-deadline" data-category="Planning" data-coming-soon="" data-search="Goal Savings saving-deadline Plan monthly deposits for a fixed savings goal. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🏁</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Goal Savings</h3>
+          <p>Plan monthly deposits for a fixed savings goal.</p>
+        </article>
+        <article class="curio-app-card" data-slug="goal-percent" data-category="Planning" data-coming-soon="" data-search="Goal Thermometer goal-percent Track progress toward a measurable goal. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎯</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Goal Thermometer</h3>
+          <p>Track progress toward a measurable goal.</p>
+        </article>
+        <article class="curio-app-card" data-slug="golden-layout" data-category="Creative" data-coming-soon="" data-search="Golden Split golden-layout Split a dimension by the golden ratio. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🌀</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Golden Split</h3>
+          <p>Split a dimension by the golden ratio.</p>
+        </article>
+        <article class="curio-app-card" data-slug="gpa-average" data-category="Learning" data-coming-soon="" data-search="Grade Average gpa-average Find the average of numeric grades. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🗂️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Grade Average</h3>
+          <p>Find the average of numeric grades.</p>
+        </article>
+        <article class="curio-app-card" data-slug="grade-target" data-category="Learning" data-coming-soon="" data-search="Grade Goal grade-target Work out the score needed on the final exam. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎓</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Grade Goal</h3>
+          <p>Work out the score needed on the final exam.</p>
+        </article>
+        <article class="curio-app-card" data-slug="granger-causality-explorer" data-category="Statistics" data-coming-soon="" data-search="Granger Causality Explorer granger-causality-explorer Test whether past X improves prediction of Y conditional on included lags/covariates. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Granger Causality Explorer</h3>
+          <p>Test whether past X improves prediction of Y conditional on included lags/covariates.</p>
+        </article>
+        <article class="curio-app-card" data-slug="hex-to-rgb" data-category="Creative" data-coming-soon="" data-search="Hex to RGB hex-to-rgb Decode a web color into red, green and blue. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎨</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Hex to RGB</h3>
+          <p>Decode a web color into red, green and blue.</p>
+        </article>
+        <article class="curio-app-card" data-slug="hierarchical-clustering-explorer" data-category="Statistics" data-coming-soon="" data-search="Hierarchical Clustering Explorer hierarchical-clustering-explorer Compute distances and linkage tree. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Hierarchical Clustering Explorer</h3>
+          <p>Compute distances and linkage tree.</p>
+        </article>
+        <article class="curio-app-card" data-slug="inflation-adjust" data-category="Money" data-coming-soon="" data-search="Inflation Lens inflation-adjust Express today&#39;s amount in future nominal dollars. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🪙</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Inflation Lens</h3>
+          <p>Express today's amount in future nominal dollars.</p>
+        </article>
+        <article class="curio-app-card" data-slug="intraclass-correlation-explorer" data-category="Statistics" data-coming-soon="" data-search="Intraclass Correlation Explorer intraclass-correlation-explorer Estimate ICC variants (one/two way, consistency/agreement, single/average). Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Intraclass Correlation Explorer</h3>
+          <p>Estimate ICC variants (one/two way, consistency/agreement, single/average).</p>
+        </article>
+        <article class="curio-app-card" data-slug="k-means-clustering-explorer" data-category="Statistics" data-coming-soon="" data-search="K-Means Clustering Explorer k-means-clustering-explorer Partition numeric observations into k clusters and display centroids/inertia. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>K-Means Clustering Explorer</h3>
+          <p>Partition numeric observations into k clusters and display centroids/inertia.</p>
+        </article>
+        <article class="curio-app-card" data-slug="kmo-sampling-adequacy" data-category="Statistics" data-coming-soon="" data-search="KMO Sampling Adequacy kmo-sampling-adequacy Compute overall and per-variable Kaiser–Meyer–Olkin sampling adequacy from correlations. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>KMO Sampling Adequacy</h3>
+          <p>Compute overall and per-variable Kaiser–Meyer–Olkin sampling adequacy from correlations.</p>
+        </article>
+        <article class="curio-app-card" data-slug="kruskal-wallis-test" data-category="Statistics" data-coming-soon="" data-search="Kruskal–Wallis Test kruskal-wallis-test Compare group rank distributions over 3+ independent groups. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Kruskal–Wallis Test</h3>
+          <p>Compare group rank distributions over 3+ independent groups.</p>
+        </article>
+        <article class="curio-app-card" data-slug="loan-budget" data-category="Money" data-coming-soon="" data-search="Loan Budget loan-budget Estimate a loan amount from affordable payments. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📋</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Loan Budget</h3>
+          <p>Estimate a loan amount from affordable payments.</p>
+        </article>
+        <article class="curio-app-card" data-slug="loan-monthly" data-category="Money" data-coming-soon="" data-search="Loan Payment loan-monthly Find a fixed loan&#39;s monthly payment. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🏦</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Loan Payment</h3>
+          <p>Find a fixed loan's monthly payment.</p>
+        </article>
+        <article class="curio-app-card" data-slug="logistic-regression-explorer" data-category="Statistics" data-coming-soon="" data-search="Logistic Regression Explorer logistic-regression-explorer Fit binary logistic GLM and display odds ratios, CIs and predicted risks. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Logistic Regression Explorer</h3>
+          <p>Fit binary logistic GLM and display odds ratios, CIs and predicted risks.</p>
+        </article>
+        <article class="curio-app-card" data-slug="mann-whitney-u-test" data-category="Statistics" data-coming-soon="" data-search="Mann–Whitney U Test mann-whitney-u-test Compare two independent ordinal/continuous groups using rank-based statistics. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Mann–Whitney U Test</h3>
+          <p>Compare two independent ordinal/continuous groups using rank-based statistics.</p>
+        </article>
+        <article class="curio-app-card" data-slug="manova-overview-lab" data-category="Statistics" data-coming-soon="" data-search="MANOVA Overview Lab manova-overview-lab Test group effects across multiple correlated continuous outcomes with Pillai/Wilks. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>MANOVA Overview Lab</h3>
+          <p>Test group effects across multiple correlated continuous outcomes with Pillai/Wilks.</p>
+        </article>
+        <article class="curio-app-card" data-slug="markup" data-category="Money" data-coming-soon="" data-search="Markup Meter markup Set a price from cost and target markup. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📦</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Markup Meter</h3>
+          <p>Set a price from cost and target markup.</p>
+        </article>
+        <article class="curio-app-card" data-slug="mcnemar-test" data-category="Statistics" data-coming-soon="" data-search="McNemar Test mcnemar-test Test discordant paired binary responses in a 2×2 matched table. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>McNemar Test</h3>
+          <p>Test discordant paired binary responses in a 2×2 matched table.</p>
+        </article>
+        <article class="curio-app-card" data-slug="mean-ci" data-category="Statistics" data-coming-soon="" data-search="Mean CI mean-ci Build a t-based confidence interval for a mean. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📊</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Mean CI</h3>
+          <p>Build a t-based confidence interval for a mean.</p>
+        </article>
+        <article class="curio-app-card" data-slug="meeting-burn" data-category="Planning" data-coming-soon="" data-search="Meeting Cost meeting-burn Estimate the people-hours consumed by a meeting. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">👥</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Meeting Cost</h3>
+          <p>Estimate the people-hours consumed by a meeting.</p>
+        </article>
+        <article class="curio-app-card" data-slug="meta-analysis-studio" data-category="Statistics" data-coming-soon="" data-search="Meta-analysis Studio meta-analysis-studio Combine study estimates and explore forest and funnel plots. Statistics Fixed-Effect Meta-Analysis Random-Effects Meta-Analysis Forest Plot Studio Funnel Plot Explorer coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Meta-analysis Studio</h3>
+          <p>Combine study estimates and explore forest and funnel plots.</p>
+        </article>
+        <article class="curio-app-card" data-slug="moving-average" data-category="Data" data-coming-soon="" data-search="Moving Average moving-average Smooth the most recent values of a series. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">〰️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Moving Average</h3>
+          <p>Smooth the most recent values of a series.</p>
+        </article>
+        <article class="curio-app-card" data-slug="multiple-linear-regression-lab" data-category="Statistics" data-coming-soon="" data-search="Multiple Linear Regression Lab multiple-linear-regression-lab Fit OLS with numeric/categorical predictors. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Multiple Linear Regression Lab</h3>
+          <p>Fit OLS with numeric/categorical predictors.</p>
+        </article>
+        <article class="curio-app-card" data-slug="multiple-testing-adjustment-lab" data-category="Statistics" data-coming-soon="" data-search="Multiple-Testing Adjustment Lab multiple-testing-adjustment-lab Adjust a vector of p-values using Bonferroni, Holm and BH/FDR methods. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Multiple-Testing Adjustment Lab</h3>
+          <p>Adjust a vector of p-values using Bonferroni, Holm and BH/FDR methods.</p>
+        </article>
+        <article class="curio-app-card" data-slug="noninferiority-planning-tool" data-category="Statistics" data-coming-soon="" data-search="Noninferiority Planning Tool noninferiority-planning-tool Plan one-sided noninferiority test and design-specific n/power under prespecified margin. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Noninferiority Planning Tool</h3>
+          <p>Plan one-sided noninferiority test and design-specific n/power under prespecified margin.</p>
+        </article>
+        <article class="curio-app-card" data-slug="number-needed-to-treat" data-category="Statistics" data-coming-soon="" data-search="Number Needed to Treat number-needed-to-treat Compute NNT = 1/absolute risk reduction and interval-aware interpretation. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Number Needed to Treat</h3>
+          <p>Compute NNT = 1/absolute risk reduction and interval-aware interpretation.</p>
+        </article>
+        <article class="curio-app-card" data-slug="odds-chance" data-category="Statistics" data-coming-soon="" data-search="Odds Translator odds-chance Convert odds into a probability. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">⚖️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Odds Translator</h3>
+          <p>Convert odds into a probability.</p>
+        </article>
+        <article class="curio-app-card" data-slug="iqr-fences" data-category="Data" data-coming-soon="" data-search="Outlier Fences iqr-fences Spot unusual values with the 1.5×IQR rule. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🚧</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Outlier Fences</h3>
+          <p>Spot unusual values with the 1.5×IQR rule.</p>
+        </article>
+        <article class="curio-app-card" data-slug="paired-test-power-planner" data-category="Statistics" data-coming-soon="" data-search="Paired-Test Power Planner paired-test-power-planner Plan paired-mean comparisons using SD of within-pair differences and effect size. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Paired-Test Power Planner</h3>
+          <p>Plan paired-mean comparisons using SD of within-pair differences and effect size.</p>
+        </article>
+        <article class="curio-app-card" data-slug="panel-fixed-vs-random-effects-guide" data-category="Statistics" data-coming-soon="" data-search="Panel Fixed-vs-Random Effects Guide panel-fixed-vs-random-effects-guide Fit fixed and random effects panel models and compare assumptions/fit. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Panel Fixed-vs-Random Effects Guide</h3>
+          <p>Fit fixed and random effects panel models and compare assumptions/fit.</p>
+        </article>
+        <article class="curio-app-card" data-slug="password-entropy" data-category="Tech" data-coming-soon="" data-search="Password Space password-entropy Estimate brute-force search space from assumptions. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔐</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Password Space</h3>
+          <p>Estimate brute-force search space from assumptions.</p>
+        </article>
+        <article class="curio-app-card" data-slug="percentile" data-category="Data" data-coming-soon="" data-search="Percentile Finder percentile Find a chosen sample percentile. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📍</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Percentile Finder</h3>
+          <p>Find a chosen sample percentile.</p>
+        </article>
+        <article class="curio-app-card" data-slug="permutation-test-explorer" data-category="Statistics" data-coming-soon="" data-search="Permutation Test Explorer permutation-test-explorer Calculate a resampling null for a user-selected statistic under explicit exchangeability assumptions. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Permutation Test Explorer</h3>
+          <p>Calculate a resampling null for a user-selected statistic under explicit exchangeability assumptions.</p>
+        </article>
+        <article class="curio-app-card" data-slug="person-time-incidence-calculator" data-category="Statistics" data-coming-soon="" data-search="Person-Time Incidence Calculator person-time-incidence-calculator Compute event incidence rates with exposure time and rate ratios/Poisson CIs. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Person-Time Incidence Calculator</h3>
+          <p>Compute event incidence rates with exposure time and rate ratios/Poisson CIs.</p>
+        </article>
+        <article class="curio-app-card" data-slug="pivot-explorer" data-category="Statistics" data-coming-soon="" data-search="Pivot Explorer pivot-explorer Aggregate a measure across one or two grouping dimensions using a selected summary statistic. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Pivot Explorer</h3>
+          <p>Aggregate a measure across one or two grouping dimensions using a selected summary statistic.</p>
+        </article>
+        <article class="curio-app-card" data-slug="poisson-regression-explorer" data-category="Statistics" data-coming-soon="" data-search="Poisson Regression Explorer poisson-regression-explorer Fit log-link count GLM and visualize expected count by predictors/exposure offset. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Poisson Regression Explorer</h3>
+          <p>Fit log-link count GLM and visualize expected count by predictors/exposure offset.</p>
+        </article>
+        <article class="curio-app-card" data-slug="prime-check" data-category="Learning" data-coming-soon="" data-search="Prime Detective prime-check Determine whether an integer is prime. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔎</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Prime Detective</h3>
+          <p>Determine whether an integer is prime.</p>
+        </article>
+        <article class="curio-app-card" data-slug="principal-components-explorer" data-category="Statistics" data-coming-soon="" data-search="Principal Components Explorer principal-components-explorer Center/scale a numeric matrix and compute principal components and explained variance. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Principal Components Explorer</h3>
+          <p>Center/scale a numeric matrix and compute principal components and explained variance.</p>
+        </article>
+        <article class="curio-app-card" data-slug="task-priority" data-category="Planning" data-coming-soon="" data-search="Priority Radar task-priority Score a task&#39;s urgency and impact. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🚦</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Priority Radar</h3>
+          <p>Score a task's urgency and impact.</p>
+        </article>
+        <article class="curio-app-card" data-slug="profit-margin" data-category="Money" data-coming-soon="" data-search="Profit Margin profit-margin Calculate profit as a share of sales. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📊</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Profit Margin</h3>
+          <p>Calculate profit as a share of sales.</p>
+        </article>
+        <article class="curio-app-card" data-slug="project-buffer" data-category="Planning" data-coming-soon="" data-search="Project Buffer project-buffer Add a safety buffer to a time estimate. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🛠️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Project Buffer</h3>
+          <p>Add a safety buffer to a time estimate.</p>
+        </article>
+        <article class="curio-app-card" data-slug="project-status" data-category="Planning" data-coming-soon="" data-search="Project Pulse project-status Compare actual work with the plan. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📌</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Project Pulse</h3>
+          <p>Compare actual work with the plan.</p>
+        </article>
+        <article class="curio-app-card" data-slug="proportion-ci" data-category="Statistics" data-coming-soon="" data-search="Proportion CI proportion-ci Compute a Wilson interval for a proportion. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎯</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Proportion CI</h3>
+          <p>Compute a Wilson interval for a proportion.</p>
+        </article>
+        <article class="curio-app-card" data-slug="number-picker" data-category="Learning" data-coming-soon="" data-search="Random Picker number-picker Draw a random whole number from a range. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎰</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Random Picker</h3>
+          <p>Draw a random whole number from a range.</p>
+        </article>
+        <article class="curio-app-card" data-slug="randomization-scheme-builder" data-category="Statistics" data-coming-soon="" data-search="Randomization Scheme Builder randomization-scheme-builder Generate reproducible simple, blocked or stratified treatment allocations. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Randomization Scheme Builder</h3>
+          <p>Generate reproducible simple, blocked or stratified treatment allocations.</p>
+        </article>
+        <article class="curio-app-card" data-slug="reading-clock" data-category="Everyday" data-coming-soon="" data-search="Reading Clock reading-clock Estimate how long a text will take to read. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📖</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Reading Clock</h3>
+          <p>Estimate how long a text will take to read.</p>
+        </article>
+        <article class="curio-app-card" data-slug="reading-ease" data-category="Creative" data-coming-soon="" data-search="Reading Ease reading-ease Get a rough English readability score. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📝</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Reading Ease</h3>
+          <p>Get a rough English readability score.</p>
+        </article>
+        <article class="curio-app-card" data-slug="regex-match" data-category="Tech" data-coming-soon="" data-search="Regex Tester regex-match Try a regular expression against text. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧷</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Regex Tester</h3>
+          <p>Try a regular expression against text.</p>
+        </article>
+        <article class="curio-app-card" data-slug="regression-diagnostics-lab" data-category="Statistics" data-coming-soon="" data-search="Regression Diagnostics Lab regression-diagnostics-lab Diagnose linear-model residuals, influence, heteroscedasticity, leverage and functional form. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Regression Diagnostics Lab</h3>
+          <p>Diagnose linear-model residuals, influence, heteroscedasticity, leverage and functional form.</p>
+        </article>
+        <article class="curio-app-card" data-slug="quick-regression" data-category="Data" data-coming-soon="" data-search="Regression Line quick-regression Fit a simple y-on-x linear model. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📉</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Regression Line</h3>
+          <p>Fit a simple y-on-x linear model.</p>
+        </article>
+        <article class="curio-app-card" data-slug="relative-risk-and-odds-ratio-cis" data-category="Statistics" data-coming-soon="" data-search="Relative Risk and Odds Ratio CIs relative-risk-and-odds-ratio-cis Estimate RR/OR and confidence intervals from 2×2 exposure-outcome data. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Relative Risk and Odds Ratio CIs</h3>
+          <p>Estimate RR/OR and confidence intervals from 2×2 exposure-outcome data.</p>
+        </article>
+        <article class="curio-app-card" data-slug="reliability-confidence-intervals" data-category="Statistics" data-coming-soon="" data-search="Reliability Confidence Intervals reliability-confidence-intervals Compute uncertainty bounds for a specified reliability statistic using validated analytic/bootstrapped method. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Reliability Confidence Intervals</h3>
+          <p>Compute uncertainty bounds for a specified reliability statistic using validated analytic/bootstrapped method.</p>
+        </article>
+        <article class="curio-app-card" data-slug="spaced-review" data-category="Learning" data-coming-soon="" data-search="Review Scheduler spaced-review Plan your next spaced repetition review. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🗓️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Review Scheduler</h3>
+          <p>Plan your next spaced repetition review.</p>
+        </article>
+        <article class="curio-app-card" data-slug="rgb-to-hex" data-category="Creative" data-coming-soon="" data-search="RGB to Hex rgb-to-hex Make a CSS hex code from RGB channels. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🖍️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>RGB to Hex</h3>
+          <p>Make a CSS hex code from RGB channels.</p>
+        </article>
+        <article class="curio-app-card" data-slug="ridge-and-lasso-explorer" data-category="Statistics" data-coming-soon="" data-search="Ridge and Lasso Explorer ridge-and-lasso-explorer Fit penalized regression over a lambda path with properly split folds and standardized predictors. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Ridge and Lasso Explorer</h3>
+          <p>Fit penalized regression over a lambda path with properly split folds and standardized predictors.</p>
+        </article>
+        <article class="curio-app-card" data-slug="robust-regression-comparator" data-category="Statistics" data-coming-soon="" data-search="Robust Regression Comparator robust-regression-comparator Compare OLS and a declared robust estimator under outlier contamination. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Robust Regression Comparator</h3>
+          <p>Compare OLS and a declared robust estimator under outlier contamination.</p>
+        </article>
+        <article class="curio-app-card" data-slug="roc-and-auc-explorer" data-category="Statistics" data-coming-soon="" data-search="ROC and AUC Explorer roc-and-auc-explorer Evaluate discriminatory performance of a numeric score on binary labels with ROC/AUC. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>ROC and AUC Explorer</h3>
+          <p>Evaluate discriminatory performance of a numeric score on binary labels with ROC/AUC.</p>
+        </article>
+        <article class="curio-app-card" data-slug="roi" data-category="Money" data-coming-soon="" data-search="ROI Snapshot roi Compare net return with initial investment. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📈</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>ROI Snapshot</h3>
+          <p>Compare net return with initial investment.</p>
+        </article>
+        <article class="curio-app-card" data-slug="discount" data-category="Everyday" data-coming-soon="" data-search="Sale Price discount Calculate your real checkout price. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🏷️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Sale Price</h3>
+          <p>Calculate your real checkout price.</p>
+        </article>
+        <article class="curio-app-card" data-slug="sampling-bias-simulator" data-category="Statistics" data-coming-soon="" data-search="Sampling Bias Simulator sampling-bias-simulator Compare a representative population sample with convenience/selection-biased samples under a controllable selection mechanism. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Sampling Bias Simulator</h3>
+          <p>Compare a representative population sample with convenience/selection-biased samples under a controllable selection mechanism.</p>
+        </article>
+        <article class="curio-app-card" data-slug="compound-savings" data-category="Money" data-coming-soon="" data-search="Savings Grower compound-savings See how recurring deposits may accumulate. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">💰</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Savings Grower</h3>
+          <p>See how recurring deposits may accumulate.</p>
+        </article>
+        <article class="curio-app-card" data-slug="scale-studio" data-category="Statistics" data-coming-soon="" data-search="Scale Studio scale-studio Set up questionnaire scoring and reverse-code items. Statistics Scale Scoring Builder Reverse-Code Assistant coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Scale Studio</h3>
+          <p>Set up questionnaire scoring and reverse-code items.</p>
+        </article>
+        <article class="curio-app-card" data-slug="pixel-density" data-category="Tech" data-coming-soon="" data-search="Screen PPI pixel-density Calculate approximate display pixel density. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📱</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Screen PPI</h3>
+          <p>Calculate approximate display pixel density.</p>
+        </article>
+        <article class="curio-app-card" data-slug="sequential-testing-simulator" data-category="Statistics" data-coming-soon="" data-search="Sequential Testing Simulator sequential-testing-simulator Simulate repeated looks and demonstrate false-positive inflation vs a specified valid sequential design. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Sequential Testing Simulator</h3>
+          <p>Simulate repeated looks and demonstrate false-positive inflation vs a specified valid sequential design.</p>
+        </article>
+        <article class="curio-app-card" data-slug="color-shade" data-category="Creative" data-coming-soon="" data-search="Shade Mixer color-shade Mix a color with white or black. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🌈</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Shade Mixer</h3>
+          <p>Mix a color with white or black.</p>
+        </article>
+        <article class="curio-app-card" data-slug="stationarity-diagnostics" data-category="Statistics" data-coming-soon="" data-search="Stationarity Diagnostics stationarity-diagnostics Combine plots and selected ADF/KPSS-type stationarity tests with deterministic-term choices. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Stationarity Diagnostics</h3>
+          <p>Combine plots and selected ADF/KPSS-type stationarity tests with deterministic-term choices.</p>
+        </article>
+        <article class="curio-app-card" data-slug="storage-days" data-category="Tech" data-coming-soon="" data-search="Storage Planner storage-days See how long your storage can last. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">💾</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Storage Planner</h3>
+          <p>See how long your storage can last.</p>
+        </article>
+        <article class="curio-app-card" data-slug="subscription-cost" data-category="Money" data-coming-soon="" data-search="Subscription Audit subscription-cost Reveal the annual cost of recurring subscriptions. Money  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">📱</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Subscription Audit</h3>
+          <p>Reveal the annual cost of recurring subscriptions.</p>
+        </article>
+        <article class="curio-app-card" data-slug="sample-proportion" data-category="Statistics" data-coming-soon="" data-search="Survey Sample Size sample-proportion Estimate sample size for a target margin of error. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">👥</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Survey Sample Size</h3>
+          <p>Estimate sample size for a target margin of error.</p>
+        </article>
+        <article class="curio-app-card" data-slug="survival-sample-size-planner" data-category="Statistics" data-coming-soon="" data-search="Survival Sample Size Planner survival-sample-size-planner Plan log-rank / Cox study n or event count under assumed HR, allocation and event rate. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Survival Sample Size Planner</h3>
+          <p>Plan log-rank / Cox study n or event count under assumed HR, allocation and event rate.</p>
+        </article>
+        <article class="curio-app-card" data-slug="survival-studio" data-category="Statistics" data-coming-soon="" data-search="Survival Studio survival-studio Explore survival curves, compare groups over time, and fit time-to-event models. Statistics Kaplan–Meier Explorer Log-Rank Test Lab Cox Proportional Hazards Lab coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Survival Studio</h3>
+          <p>Explore survival curves, compare groups over time, and fit time-to-event models.</p>
+        </article>
+        <article class="curio-app-card" data-slug="tax-added" data-category="Everyday" data-coming-soon="" data-search="Tax Tacker tax-added Add sales tax to an item. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧮</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Tax Tacker</h3>
+          <p>Add sales tax to an item.</p>
+        </article>
+        <article class="curio-app-card" data-slug="edit-distance" data-category="Creative" data-coming-soon="" data-search="Text Difference edit-distance Count insertions, deletions and substitutions. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧩</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Text Difference</h3>
+          <p>Count insertions, deletions and substitutions.</p>
+        </article>
+        <article class="curio-app-card" data-slug="reverse-text" data-category="Creative" data-coming-soon="" data-search="Text Mirror reverse-text Reverse characters for playful text experiments. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔁</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Text Mirror</h3>
+          <p>Reverse characters for playful text experiments.</p>
+        </article>
+        <article class="curio-app-card" data-slug="observers-laboratory" data-category="Experiments" data-coming-soon="" data-search="The Observer&#39;s Laboratory observers-laboratory Explore probability and analytical reasoning through guided experiments. Experiments  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">◈</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>The Observer's Laboratory</h3>
+          <p>Explore probability and analytical reasoning through guided experiments.</p>
+        </article>
+        <article class="curio-app-card" data-slug="time-blocks" data-category="Planning" data-coming-soon="" data-search="Time Blocker time-blocks Count available blocks within a schedule. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧩</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Time Blocker</h3>
+          <p>Count available blocks within a schedule.</p>
+        </article>
+        <article class="curio-app-card" data-slug="tip-total" data-category="Everyday" data-coming-soon="" data-search="Tip &amp; Total tip-total Calculate a tip and final bill. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">💁</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Tip &amp; Total</h3>
+          <p>Calculate a tip and final bill.</p>
+        </article>
+        <article class="curio-app-card" data-slug="title-caser" data-category="Creative" data-coming-soon="" data-search="Title Case title-caser Convert words into title-style capitalization. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔡</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Title Case</h3>
+          <p>Convert words into title-style capitalization.</p>
+        </article>
+        <article class="curio-app-card" data-slug="travel-duration" data-category="Everyday" data-coming-soon="" data-search="Travel Time travel-duration Estimate arrival time from distance and speed. Everyday  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">⏱️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Travel Time</h3>
+          <p>Estimate arrival time from distance and speed.</p>
+        </article>
+        <article class="curio-app-card" data-slug="trend-seasonality-decomposition" data-category="Statistics" data-coming-soon="" data-search="Trend–Seasonality Decomposition trend-seasonality-decomposition Decompose a regular series into trend, seasonality and remainder with STL. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Trend–Seasonality Decomposition</h3>
+          <p>Decompose a regular series into trend, seasonality and remainder with STL.</p>
+        </article>
+        <article class="curio-app-card" data-slug="type-scale" data-category="Creative" data-coming-soon="" data-search="Type Scale type-scale Create a modular typography step. Creative  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔠</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Type Scale</h3>
+          <p>Create a modular typography step.</p>
+        </article>
+        <article class="curio-app-card" data-slug="url-decode" data-category="Tech" data-coming-soon="" data-search="URL Decoder url-decode Decode percent-encoded text. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔓</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>URL Decoder</h3>
+          <p>Decode percent-encoded text.</p>
+        </article>
+        <article class="curio-app-card" data-slug="url-encode" data-category="Tech" data-coming-soon="" data-search="URL Encoder url-encode Encode special characters for a URL component. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔗</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>URL Encoder</h3>
+          <p>Encode special characters for a URL component.</p>
+        </article>
+        <article class="curio-app-card" data-slug="text-bytes" data-category="Tech" data-coming-soon="" data-search="UTF-8 Byte Count text-bytes Compare characters with UTF-8 storage size. Tech  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧵</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>UTF-8 Byte Count</h3>
+          <p>Compare characters with UTF-8 storage size.</p>
+        </article>
+        <article class="curio-app-card" data-slug="weekly-balance" data-category="Planning" data-coming-soon="" data-search="Weekly Capacity weekly-balance Check how much time your commitments leave. Planning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">⚖️</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Weekly Capacity</h3>
+          <p>Check how much time your commitments leave.</p>
+        </article>
+        <article class="curio-app-card" data-slug="weighted-grade" data-category="Learning" data-coming-soon="" data-search="Weighted Grades weighted-grade Combine two weighted assessment scores. Learning  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🏅</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Weighted Grades</h3>
+          <p>Combine two weighted assessment scores.</p>
+        </article>
+        <article class="curio-app-card" data-slug="wilcoxon-signed-rank-test" data-category="Statistics" data-coming-soon="" data-search="Wilcoxon Signed-Rank Test wilcoxon-signed-rank-test Test symmetry-based location shift of nonzero paired differences. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Wilcoxon Signed-Rank Test</h3>
+          <p>Test symmetry-based location shift of nonzero paired differences.</p>
+        </article>
+        <article class="curio-app-card" data-slug="winsorization-explorer" data-category="Statistics" data-coming-soon="" data-search="Winsorization Explorer winsorization-explorer Cap observations at selected quantile thresholds and compare robust/ordinary summaries. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">∑</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Winsorization Explorer</h3>
+          <p>Cap observations at selected quantile thresholds and compare robust/ordinary summaries.</p>
+        </article>
+        <article class="curio-app-card" data-slug="z-test" data-category="Statistics" data-coming-soon="" data-search="Z to P z-test Convert a Z statistic into a p-value. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🧪</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Z to P</h3>
+          <p>Convert a Z statistic into a p-value.</p>
+        </article>
+        <article class="curio-app-card" data-slug="z-score" data-category="Data" data-coming-soon="" data-search="Z-Score Finder z-score Find how far a value is from the mean. Data  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🎯</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Z-Score Finder</h3>
+          <p>Find how far a value is from the mean.</p>
+        </article>
+        <article class="curio-app-card" data-slug="z-power" data-category="Statistics" data-coming-soon="" data-search="Z-test Power z-power Approximate power for a two-sided mean test. Statistics  coming soon">
+          <div class="curio-card-top">
+            <span class="curio-card-mark" aria-hidden="true">🔋</span>
+            <span class="curio-card-status">Coming soon</span>
+          </div>
+          <h3>Z-test Power</h3>
+          <p>Approximate power for a two-sided mean test.</p>
+        </article>
+      </div>
     </section>
   </div>
 </main>

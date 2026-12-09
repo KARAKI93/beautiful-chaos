@@ -3,6 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const category = document.querySelector("#desk-category");
   const favoriteFilter = document.querySelector("#desk-favorites");
   const upcoming = document.querySelector("#desk-upcoming");
+  const roadmapLink = document.querySelector("#desk-roadmap-link");
   const cards = [...document.querySelectorAll(".curio-app-card")];
   let favorites = new Set();
 
@@ -30,6 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
       (comingSoon ? " · " + comingSoon + " coming soon" : "");
     document.querySelector("#desk-empty").hidden = visible + comingSoon !== 0;
     if (upcoming) upcoming.hidden = comingSoon === 0;
+    if (roadmapLink) roadmapLink.hidden = comingSoon === 0;
   }
 
   for (const card of cards) {

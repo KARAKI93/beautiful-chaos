@@ -41,6 +41,10 @@ The first calculator you open may take a little longer while the browser loads t
 - [Deadline Planner](https://karaki93.github.io/beautiful-chaos/apps/deadline-capacity/) shows the daily pace needed to finish within the workdays you have.
 - [Aspect Ratio](https://karaki93.github.io/beautiful-chaos/apps/aspect-fit/) finds a height for your target width and previews the shape.
 
+## Coming soon
+
+Browse the [Coming soon section](https://karaki93.github.io/beautiful-chaos/#desk-upcoming) in the launcher to see planned apps by name and category.
+
 ## About this repository
 
 This repository holds the browser version of the apps, built with R Shiny and Shinylive. GitHub Actions publishes the site to GitHub Pages.
