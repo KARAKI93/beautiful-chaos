@@ -35,6 +35,8 @@ The assessment data in `data/items_en.csv` and `data/forms.json` are preserved f
 
 ## Privacy and reports
 
+Open **Constellation** after completing an assessment or opening a saved report. It shows the most recent loaded result per instrument, with selectable dimensions and an equivalent score table. Lines represent group membership. [The Mind Laboratory methods](../../docs/MIND_LABORATORY_VERIFICATION.md)
+
 In the browser edition, the assessment and scoring run on the visitor's device. Native Shiny is limited to local loopback use. Current item responses stay in session memory and are cleared when the session ends or by **Clear responses** during the assessment. There is no account or analytics integration. CSV, JSON and printable HTML downloads contain scores and method information. Choosing **Save this report** stores a scored summary and form metadata in unencrypted storage for that browser profile. Use **Saved reports** to reopen or delete those records. Take care when sharing downloads or using a shared browser profile.
 
 ## Verification

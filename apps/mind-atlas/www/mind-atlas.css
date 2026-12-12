@@ -160,6 +160,16 @@
 }
 .mind-scale-track span { display: block; height: 100%; background: var(--purple); }
 .mind-science, .mind-history-list li { overflow-wrap: anywhere; }
+.mind-network-tools { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .7rem; }
+.mind-network-svg { display: block; width: min(100%, 54rem); height: auto; background: var(--surface); border: 1px solid var(--line); border-radius: .8rem; touch-action: pan-y; }
+.mind-network-edge { stroke: var(--control-line); stroke-width: 1.4; }
+.mind-network-form { fill: var(--canvas); stroke: var(--cyan); stroke-width: 2; }
+.mind-network-category { fill: var(--canvas); stroke: var(--ink); stroke-width: 1.5; }
+.mind-network-trait { cursor: pointer; }
+.mind-network-trait circle { fill: var(--result-bg); stroke: var(--purple); stroke-width: 2; }
+.mind-network-trait:hover circle { stroke: var(--cyan); stroke-width: 3; }
+.mind-network-label, .mind-network-value { fill: var(--ink); font: 15px system-ui,sans-serif; text-anchor: middle; dominant-baseline: middle; }
+.mind-network-value { font-weight: 700; }
 @media (max-width: 620px) {
   .mind-toolbar .shiny-input-container { width: 100%; }
   .mind-root :is(.mind-filter, .mind-card-grid, .mind-results-grid, .mind-map-controls) {

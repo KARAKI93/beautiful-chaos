@@ -33,9 +33,13 @@ The first calculator you open may take a little longer while the browser loads t
 - [Cluster Quest](https://karaki93.github.io/beautiful-chaos/apps/cluster-quest/) challenges you to place cluster centers before revealing the generated groups.
 - [The Observer's Laboratory](https://karaki93.github.io/beautiful-chaos/apps/observers-laboratory/) lets you make predictions at three stations and compare exact chances with simulated results.
 
-## Personality assessments
+## The Mind Laboratory
 
-- [The Mind Atlas](https://karaki93.github.io/beautiful-chaos/apps/mind-atlas/) offers two English IPIP self-assessments, an interactive profile, and scored reports you can download or save in your browser. The assessments and scoring run on your device.
+- [The Mind Laboratory](https://karaki93.github.io/beautiful-chaos/apps/mind-laboratory/) lets you browse psychological experiments or choose **Surprise Me** for a short activity.
+- [The Mind Atlas](https://karaki93.github.io/beautiful-chaos/apps/mind-atlas/) offers two English IPIP assessments and builds a Chaos Constellation from the profiles you complete.
+- [The Confidence Trap](https://karaki93.github.io/beautiful-chaos/apps/confidence-trap/) compares confidence with accuracy on short arithmetic and probability questions.
+- [Reality Is Lying to You](https://karaki93.github.io/beautiful-chaos/apps/reality-lab/) lets you adjust two visual illusions and reveal the actual geometry.
+- [Stroop Challenge](https://karaki93.github.io/beautiful-chaos/apps/stroop-challenge/) compares response times and accuracy on color words or the non-color Arrow flanker.
 
 ## Everyday, planning, and creative tools
 

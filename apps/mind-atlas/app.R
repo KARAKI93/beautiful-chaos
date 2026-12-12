@@ -1,8 +1,8 @@
 shared <- if (dir.exists("shared")) "shared" else "../../packages"
-for (path in c("curioCore/R/export.R", "curioUI/R/ui.R")) {
+for (path in c("curioCore/R/export.R", "curioCore/R/device-request.R", "curioUI/R/ui.R", "curioMind/R/lab.R")) {
   source(file.path(shared, path), local = TRUE, encoding = "UTF-8")
 }
-for (module in c("repository", "scoring", "privacy", "reports", "library", "assessment", "results")) {
+for (module in c("repository", "scoring", "privacy", "reports", "library", "assessment", "results", "constellation")) {
   source(file.path("modules", paste0(module, ".R")), local = TRUE, encoding = "UTF-8")
 }
 
@@ -25,7 +25,8 @@ atlas_ui <- function(request) {
   t <- htmltools::tags
   allowed <- mind_local_request(request)
   body <- if (allowed) htmltools::tagList(
-    t$head(t$link(rel = "stylesheet", href = "mind-atlas.css"), t$script(src = "mind-atlas.js", defer = "defer")),
+    t$head(t$link(rel = "stylesheet", href = "mind-atlas.css"), t$script(src = "mind-atlas.js", defer = "defer"),
+      t$script(src = "constellation.js", defer = "defer")),
     t$div(id = "mind-root", class = "mind-root",
       t$div(class = "mind-toolbar",
         shiny::uiOutput("mind-navigation"),
@@ -46,6 +47,7 @@ atlas_server <- function(input, output, session) {
   screen <- shiny::reactiveVal("library")
   selected <- shiny::reactiveVal(NULL)
   report <- shiny::reactiveVal(NULL)
+  profiles <- shiny::reactiveVal(list())
   history_error <- shiny::reactiveVal(NULL)
   locale <- shiny::reactive(if (identical(input[["mind-locale"]], "ar")) "ar" else "en")
   form <- shiny::reactive(atlas_forms[[shiny::req(selected())]])
@@ -54,14 +56,20 @@ atlas_server <- function(input, output, session) {
     selected(id)
     screen("detail")
   })
+  open_profile <- function(profile) {
+    report(profile)
+    profiles(mind_latest_profile(profiles(), profile))
+    screen("results")
+  }
   runner <- mind_runner_server("assessment", form, locale, function() screen() == "runner",
     function(form, scales) {
-      report(list(record = mind_new_report(form, scales), form = form, scales = scales))
-      screen("results")
+      open_profile(list(record = mind_new_report(form, scales), form = form, scales = scales))
     })
   mind_results_server("results", report, locale)
+  mind_constellation_server("constellation", profiles, locale)
 
   shiny::observeEvent(input[["mind-library"]], screen("library"))
+  shiny::observeEvent(input[["mind-constellation"]], screen("constellation"))
   shiny::observeEvent(input[["mind-start"]], {
     shiny::req(screen() == "detail", selected())
     screen("runner")
@@ -73,8 +81,7 @@ atlas_server <- function(input, output, session) {
   shiny::observeEvent(input[["mind-open-saved"]], {
     shiny::req(screen() == "history")
     tryCatch({
-      report(mind_read_report(input[["mind-open-saved"]], atlas_forms))
-      screen("results")
+      open_profile(mind_read_report(input[["mind-open-saved"]], atlas_forms))
     }, mind_input_error = function(error) history_error(conditionMessage(error)))
   })
   output[["mind-history-error"]] <- shiny::renderUI({
@@ -84,7 +91,9 @@ atlas_server <- function(input, output, session) {
     language <- locale()
     t$nav(class = "mind-navigation", `aria-label` = mind_tr(language, "Mind Atlas", "أطلس العقل"),
       lang = language, dir = if (language == "ar") "rtl" else "ltr",
+      lab_link("mind-laboratory", mind_tr(language, "Mind Laboratory", "مختبر العقل"), "curio-button"),
       shiny::actionButton("mind-library", mind_tr(language, "Assessments", "المقاييس"), class = "curio-button"),
+      shiny::actionButton("mind-constellation", mind_tr(language, "Constellation", "عرض الأبعاد"), class = "curio-button"),
       shiny::actionButton("mind-saved", mind_tr(language, "Saved reports", "التقارير المحفوظة"), class = "curio-button"))
   })
   output[["mind-screen"]] <- shiny::renderUI({
@@ -95,6 +104,7 @@ atlas_server <- function(input, output, session) {
         library = mind_library_ui("catalog", language),
         detail = mind_instrument_ui(form(), language, runner$answered()),
         runner = mind_runner_ui("assessment"),
+        constellation = mind_constellation_ui("constellation"),
         results = mind_results_ui("results"),
         history = mind_history_ui(language)))
   })

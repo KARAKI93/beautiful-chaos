@@ -1,0 +1,15 @@
+.stroop-display {
+  display: grid; place-items: center; min-height: 9rem; min-width: 0; background: var(--canvas);
+  border: 1px solid var(--line); border-radius: .7rem; font-size: clamp(1.65rem, 8vw, 3.8rem);
+  font-weight: 750; letter-spacing: .035em; font-variant-numeric: tabular-nums;
+}
+.stroop-display[data-ink="Red"] { color: #ff7a86; }
+.stroop-display[data-ink="Blue"] { color: #79b8ff; }
+.stroop-display[data-ink="Green"] { color: #78e0a4; }
+.stroop-display[data-ink="Amber"] { color: #ffd276; }
+:root[data-theme="light"] .stroop-display[data-ink="Red"] { color: #a42134; }
+:root[data-theme="light"] .stroop-display[data-ink="Blue"] { color: #1a52a4; }
+:root[data-theme="light"] .stroop-display[data-ink="Green"] { color: #11653a; }
+:root[data-theme="light"] .stroop-display[data-ink="Amber"] { color: #754904; }
+.stroop-choice { touch-action: manipulation; min-width: min(7.25rem, 100%); }
+.lab-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

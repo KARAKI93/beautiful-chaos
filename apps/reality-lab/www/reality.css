@@ -1,0 +1,7 @@
+.lab-plot.reality-figure svg { width: min(100%, 42rem); }
+.reality-surround { fill: var(--surface-2); stroke: var(--control-line); stroke-width: 1.5; }
+.reality-target { fill: var(--purple); stroke: var(--ink); stroke-width: 1.5; }
+.reality-shaft, .reality-fin { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.reality-measure { stroke: var(--cyan); stroke-width: 2; stroke-dasharray: 5 3; }
+.reality-figure .lab-label { font-size: 15px; }
+.lab-page input[data-reality-adjust] { min-height: 44px; }

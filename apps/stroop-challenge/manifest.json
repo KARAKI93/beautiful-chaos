@@ -1,0 +1,53 @@
+{
+  "id": "stroop-challenge",
+  "slug": "stroop-challenge",
+  "title": "Stroop Challenge",
+  "description": "Compare accuracy and response times under matching and conflicting cues.",
+  "category": "Experiments",
+  "kind": "playable-experiment",
+  "status": "prototype",
+  "runtime": "server-shiny",
+  "entrypoint": "apps/stroop-challenge/app.R",
+  "launch_path": "/apps/stroop-challenge",
+  "local_port_offset": 36,
+  "version": "0.1.0",
+  "symbol": "◉",
+  "tags": [
+    "psychology",
+    "mind laboratory",
+    "stroop challenge"
+  ],
+  "audiences": [
+    "general",
+    "student"
+  ],
+  "guide_ids": [
+    "MIND-STROOP"
+  ],
+  "legacy_ids": [],
+  "requires": [
+    "shiny",
+    "bslib",
+    "htmltools",
+    "jsonlite"
+  ],
+  "shared": [
+    "curioCore",
+    "curioUI",
+    "curioMind"
+  ],
+  "related_app_ids": [
+    "mind-laboratory",
+    "confidence-trap"
+  ],
+  "verification": {
+    "evidence": "docs/MIND_LABORATORY_VERIFICATION.md",
+    "references": [
+      "https://www.yorku.ca/pclassic/Stroop/",
+      "https://peerj.com/articles/9414/",
+      "https://doi.org/10.3758/BF03203267"
+    ]
+  },
+  "privacy": "Session data stays in the browser runtime or the local loopback R process. Saving a scored summary is optional.",
+  "license": "Under review before redistribution"
+}

@@ -1,12 +1,32 @@
 root <- Sys.getenv("CURIO_PROJECT_ROOT")
 app_dir <- file.path(root, "apps", "mind-atlas")
-for (file in c("curioCore/R/export.R", "curioUI/R/ui.R")) {
+for (file in c("curioCore/R/export.R", "curioCore/R/device-request.R", "curioUI/R/ui.R")) {
   source(file.path(root, "packages", file), local = TRUE, encoding = "UTF-8")
 }
-for (module in c("repository", "scoring", "privacy", "reports", "library", "assessment", "results")) {
+for (module in c("repository", "scoring", "privacy", "reports", "library", "assessment", "results", "constellation")) {
   source(file.path(app_dir, "modules", paste0(module, ".R")), local = TRUE, encoding = "UTF-8")
 }
 forms <- mind_load_repository(file.path(app_dir, "data"))
+
+testthat::test_that("the constellation grows only from completed instrument profiles", {
+  make_profile <- function(form, day, response) {
+    scores <- score_assessment(form, replace(mind_blank(form), TRUE, response))
+    list(record = mind_new_report(form, scores, as.POSIXct(paste0("2026-12-", day, " 00:00:00"), tz = "UTC")),
+      form = form, scales = scores)
+  }
+  mini <- make_profile(forms[["mini-ipip-20"]], 12, 3)
+  long <- make_profile(forms[["ipip-bffm-50"]], 12, 5)
+  testthat::expect_null(mind_constellation_rows(list()))
+  profiles <- mind_latest_profile(list(), mini)
+  testthat::expect_equal(mind_constellation_rows(profiles)$scale_position, rep(50, 5))
+  profiles <- mind_latest_profile(profiles, long)
+  points <- mind_constellation_rows(profiles)
+  testthat::expect_equal(nrow(points), 10)
+  testthat::expect_equal(points$raw_sum, c(rep(12, 5), 30, 34, 34, 18, 38))
+  testthat::expect_true(all(c("Neuroticism", "Emotional Stability") %in% points$label))
+  earlier <- make_profile(forms[["mini-ipip-20"]], 11, 1)
+  testthat::expect_identical(mind_latest_profile(profiles, earlier), profiles)
+})
 
 testthat::test_that("the runner retains responses and rejects skipped or mismatched items", {
   assessment <- forms[["mini-ipip-20"]]

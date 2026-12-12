@@ -36,7 +36,8 @@
   ],
   "shared": [
     "curioCore",
-    "curioUI"
+    "curioUI",
+    "curioMind"
   ],
   "related_app_ids": [],
   "verification": {

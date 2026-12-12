@@ -1,0 +1,51 @@
+{
+  "id": "confidence-trap",
+  "slug": "confidence-trap",
+  "title": "The Confidence Trap",
+  "description": "Answer probability questions and see how closely confidence matches accuracy.",
+  "category": "Experiments",
+  "kind": "playable-experiment",
+  "status": "prototype",
+  "runtime": "server-shiny",
+  "entrypoint": "apps/confidence-trap/app.R",
+  "launch_path": "/apps/confidence-trap",
+  "local_port_offset": 34,
+  "version": "0.1.0",
+  "symbol": "◉",
+  "tags": [
+    "psychology",
+    "mind laboratory",
+    "confidence trap"
+  ],
+  "audiences": [
+    "general",
+    "student"
+  ],
+  "guide_ids": [
+    "MIND-CONFIDENCE"
+  ],
+  "legacy_ids": [],
+  "requires": [
+    "shiny",
+    "bslib",
+    "htmltools",
+    "jsonlite"
+  ],
+  "shared": [
+    "curioCore",
+    "curioUI",
+    "curioMind"
+  ],
+  "related_app_ids": [
+    "mind-laboratory",
+    "decision-lab"
+  ],
+  "verification": {
+    "evidence": "docs/MIND_LABORATORY_VERIFICATION.md",
+    "references": [
+      "https://doi.org/10.1198/016214506000001437"
+    ]
+  },
+  "privacy": "Session data stays in the browser runtime or the local loopback R process. Saving a scored summary is optional.",
+  "license": "Under review before redistribution"
+}
