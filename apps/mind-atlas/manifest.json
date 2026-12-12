@@ -1,0 +1,52 @@
+{
+  "id": "mind-atlas",
+  "slug": "mind-atlas",
+  "title": "The Mind Atlas",
+  "description": "Explore two English IPIP personality assessments and compare your scale positions in an interactive profile.",
+  "category": "Learning",
+  "kind": "lab",
+  "status": "prototype",
+  "runtime": "server-shiny",
+  "entrypoint": "apps/mind-atlas/app.R",
+  "launch_path": "/apps/mind-atlas",
+  "local_port_offset": 29,
+  "version": "1.0.0",
+  "symbol": "◉",
+  "tags": [
+    "personality",
+    "psychometric lab",
+    "IPIP",
+    "Big Five",
+    "self-report"
+  ],
+  "audiences": [
+    "adult",
+    "general",
+    "student"
+  ],
+  "guide_ids": [
+    "MIND-ATLAS"
+  ],
+  "legacy_ids": [],
+  "requires": [
+    "shiny",
+    "bslib",
+    "htmltools",
+    "jsonlite"
+  ],
+  "shared": [
+    "curioCore",
+    "curioUI"
+  ],
+  "related_app_ids": [],
+  "verification": {
+    "evidence": "docs/MIND_ATLAS_VERIFICATION.md",
+    "references": [
+      "https://www.ipip.ori.org/New_IPIP-50-item-scale.htm",
+      "https://www.ipip.ori.org/newBigFive5broadKey.htm",
+      "https://www.ipip.ori.org/MiniIPIPKey.htm"
+    ]
+  },
+  "privacy": "Browser or local loopback execution. Answers stay in session memory. Scored reports are saved on device only after an explicit request.",
+  "license": "IPIP items are public domain. Application code follows the Beautiful Chaos project terms."
+}

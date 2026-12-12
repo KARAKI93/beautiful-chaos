@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "notes": [
+    "Public-domain IPIP item content from official IPIP website.",
+    "Administer original response anchors to preserve intended scoring.",
+    "Big Five factor IV differs: 50-item original Emotional Stability; Mini-IPIP Neuroticism.",
+    "Normalized chart score = (raw - theoretical_min)/(theoretical_max - theoretical_min)*100. Never label it a percentile.",
+    "Do not map 50-item Arabic adaptation to this item set: it contains item substitutions and altered polarity in multiple positions."
+  ],
+  "forms": [
+    {
+      "id": "ipip-bffm-50",
+      "name_en": "IPIP Big-Five Factor Markers (50 items)",
+      "language": "en",
+      "source_url": "https://www.ipip.ori.org/newBigFive5broadKey.htm",
+      "version": "original-source-2026-12-11",
+      "response_options": {
+        "1": "Very Inaccurate",
+        "2": "Moderately Inaccurate",
+        "3": "Neither Accurate Nor Inaccurate",
+        "4": "Moderately Accurate",
+        "5": "Very Accurate"
+      },
+      "scale_labels": [
+        "extraversion",
+        "agreeableness",
+        "conscientiousness",
+        "emotional_stability",
+        "intellect_imagination"
+      ],
+      "scale_label_note": "Factor IV is Emotional Stability, not Neuroticism. Factor V is Intellect/Imagination.",
+      "items": [
+        {
+          "item_id": "IPIP_BFFM_001",
+          "dimension": "extraversion",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_006",
+          "dimension": "extraversion",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_011",
+          "dimension": "extraversion",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_016",
+          "dimension": "extraversion",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_021",
+          "dimension": "extraversion",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_026",
+          "dimension": "extraversion",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_031",
+          "dimension": "extraversion",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_036",
+          "dimension": "extraversion",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_041",
+          "dimension": "extraversion",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_046",
+          "dimension": "extraversion",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_002",
+          "dimension": "agreeableness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_007",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_012",
+          "dimension": "agreeableness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_017",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_022",
+          "dimension": "agreeableness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_027",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_032",
+          "dimension": "agreeableness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_037",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_042",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_047",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_003",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_008",
+          "dimension": "conscientiousness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_013",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_018",
+          "dimension": "conscientiousness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_023",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_028",
+          "dimension": "conscientiousness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_033",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_038",
+          "dimension": "conscientiousness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_043",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_048",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_004",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_009",
+          "dimension": "emotional_stability",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_014",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_019",
+          "dimension": "emotional_stability",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_024",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_029",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_034",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_039",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_044",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_049",
+          "dimension": "emotional_stability",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_005",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_010",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_015",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_020",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_025",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_030",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_035",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_040",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_045",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_050",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        }
+      ],
+      "score_rule": "Score each item as response r (positive) or 6-r (reverse); sum within dimension. No scoring with unanswered items.",
+      "scoring_min_per_dimension": 10,
+      "scoring_max_per_dimension": 50
+    },
+    {
+      "id": "mini-ipip-20",
+      "name_en": "Mini-IPIP (20 items)",
+      "language": "en",
+      "source_url": "https://www.ipip.ori.org/MiniIPIPKey.htm",
+      "version": "original-source-2026-12-11",
+      "response_options": {
+        "1": "Very Inaccurate",
+        "2": "Moderately Inaccurate",
+        "3": "Neither Accurate Nor Inaccurate",
+        "4": "Moderately Accurate",
+        "5": "Very Accurate"
+      },
+      "scale_labels": [
+        "extraversion",
+        "agreeableness",
+        "conscientiousness",
+        "neuroticism",
+        "intellect_imagination"
+      ],
+      "scale_label_note": "Factor IV is Neuroticism as scored by Donnellan et al. (2006), not Emotional Stability.",
+      "items": [
+        {
+          "item_id": "IPIP_BFFM_001",
+          "dimension": "extraversion",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_031",
+          "dimension": "extraversion",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_006",
+          "dimension": "extraversion",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_016",
+          "dimension": "extraversion",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_017",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_042",
+          "dimension": "agreeableness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_032",
+          "dimension": "agreeableness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_022",
+          "dimension": "agreeableness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_023",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_033",
+          "dimension": "conscientiousness",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_028",
+          "dimension": "conscientiousness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_018",
+          "dimension": "conscientiousness",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_039",
+          "dimension": "neuroticism",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_029",
+          "dimension": "neuroticism",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_009",
+          "dimension": "neuroticism",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_019",
+          "dimension": "neuroticism",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_015",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": false
+        },
+        {
+          "item_id": "IPIP_BFFM_010",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_020",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": true
+        },
+        {
+          "item_id": "IPIP_BFFM_030",
+          "dimension": "intellect_imagination",
+          "reverse_keyed": true
+        }
+      ],
+      "score_rule": "Score each item as response r (positive) or 6-r (reverse); sum within dimension. No scoring with unanswered items.",
+      "scoring_min_per_dimension": 4,
+      "scoring_max_per_dimension": 20
+    }
+  ]
+}
