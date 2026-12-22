@@ -28,6 +28,7 @@ The first calculator you open may take a little longer while the browser loads t
 ## Decisions and simulations
 
 - [Decision Lab](https://karaki93.github.io/beautiful-chaos/apps/decision-lab/) compares your options using the things that matter to you.
+- [Chance Lab](https://karaki93.github.io/beautiful-chaos/apps/chance-lab/) lets you flip a virtual coin in batches and compare the results with exact probabilities.
 - [Probability Playground](https://karaki93.github.io/beautiful-chaos/apps/probability-playground/) shows how repeated random trials build a distribution.
 - [Random Walk](https://karaki93.github.io/beautiful-chaos/apps/random-walk/) lets you replay random paths and explore where they end.
 - [Cluster Quest](https://karaki93.github.io/beautiful-chaos/apps/cluster-quest/) challenges you to place cluster centers before revealing the generated groups.
@@ -49,8 +50,10 @@ The first calculator you open may take a little longer while the browser loads t
 
 - [Recipe Resizer](https://karaki93.github.io/beautiful-chaos/apps/recipe-scale/) scales an ingredient to a different number of servings.
 - [Deadline Planner](https://karaki93.github.io/beautiful-chaos/apps/deadline-capacity/) shows the daily pace needed to finish within the workdays you have.
+- [Date Distance](https://karaki93.github.io/beautiful-chaos/apps/days-apart/) counts calendar days, weekdays and weekend days in either direction, with the option to include both dates.
 - [Aspect Ratio](https://karaki93.github.io/beautiful-chaos/apps/aspect-fit/) finds a height for your target width and previews the shape.
 - [Bill Splitter](https://karaki93.github.io/beautiful-chaos/apps/split-bill/) divides a bill and tip into equal or weighted shares that add up to the cent.
+- [Tip & Total](https://karaki93.github.io/beautiful-chaos/apps/tip-total/) shows a live receipt as you adjust the tip percentage.
 - [Unit Price Detective](https://karaki93.github.io/beautiful-chaos/apps/unit-price/) compares two prices using the same quantity.
 - [Work Hours](https://karaki93.github.io/beautiful-chaos/apps/work-time/) calculates work time after breaks, including overnight shifts.
 
