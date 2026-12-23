@@ -42,7 +42,7 @@ The first calculator you open may take a little longer while the browser loads t
 - [Reality Is Lying to You](https://karaki93.github.io/beautiful-chaos/apps/reality-lab/) lets you adjust two visual illusions and reveal the actual geometry.
 - [Stroop Challenge](https://karaki93.github.io/beautiful-chaos/apps/stroop-challenge/) compares response times and accuracy on color words or the non-color Arrow flanker.
 
-## Everyday, planning, and creative tools
+## Everyday, planning, tech, and creative tools
 
 - [Focus Sprint](https://karaki93.github.io/beautiful-chaos/apps/pomodoro/) plans focus and break intervals and runs a timer in your browser.
 - [Word & Character Counter](https://karaki93.github.io/beautiful-chaos/apps/word-counter/) counts words, characters and whitespace as you type or paste.
@@ -56,6 +56,9 @@ The first calculator you open may take a little longer while the browser loads t
 - [Tip & Total](https://karaki93.github.io/beautiful-chaos/apps/tip-total/) shows a live receipt as you adjust the tip percentage.
 - [Unit Price Detective](https://karaki93.github.io/beautiful-chaos/apps/unit-price/) compares two prices using the same quantity.
 - [Work Hours](https://karaki93.github.io/beautiful-chaos/apps/work-time/) calculates work time after breaks, including overnight shifts.
+- [Change Compass](https://karaki93.github.io/beautiful-chaos/apps/percentage-change/) compares two values in units and percent. Swap them to see the return trip.
+- [Meeting Cost](https://karaki93.github.io/beautiful-chaos/apps/meeting-burn/) estimates team time and cost for a meeting and lets you try shorter time slots.
+- [Download Time](https://karaki93.github.io/beautiful-chaos/apps/download-clock/) estimates time left using the file size, connection speed and percentage already downloaded.
 
 ## Coming soon
 
