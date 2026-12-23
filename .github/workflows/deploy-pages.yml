@@ -10,18 +10,16 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  upload:
     runs-on: ubuntu-latest
-    env:
-      # A rerun keeps earlier artifacts from the same workflow run.
-      PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      pages: read
+    env:
+      # A full rerun creates a new upload. A deploy-only retry reuses this name.
+      PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+    outputs:
+      artifact_name: ${{ env.PAGES_ARTIFACT }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v6
@@ -29,7 +27,22 @@ jobs:
         with:
           name: ${{ env.PAGES_ARTIFACT }}
           path: '.'
+      # A finalized upload can take time to appear in the Actions listing.
+      # https://github.com/actions/deploy-pages/issues/451
+      - name: Allow GitHub to index the Pages artifact
+        run: sleep 60
+
+  deploy:
+    needs: upload
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
         with:
-          artifact_name: ${{ env.PAGES_ARTIFACT }}
+          artifact_name: ${{ needs.upload.outputs.artifact_name }}
