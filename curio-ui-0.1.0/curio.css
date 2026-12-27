@@ -222,7 +222,15 @@ p { margin: 0 0 12px; }
   .curio-filters label:first-child { grid-column: 1 / -1; }
   .curio-footer { flex-direction: column; gap: 4px; }
 }
+@media (max-width: 440px) {
+  .curio-topbar-inner, .curio-topbar-actions, .curio-brand { gap: 6px; }
+  .curio-brand { font-size: 1rem; }
+  .curio-brand img { width: 30px; height: 30px; }
+  .curio-back { font-size: .85rem; }
+  .curio-theme { padding-inline: 7px; }
+}
 @media (max-width: 350px) {
+  .curio-brand img { display: none; }
   .curio-fields-2 { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .curio-theme { padding-inline: 6px; }
   .curio-metric { padding-inline: 7px; }

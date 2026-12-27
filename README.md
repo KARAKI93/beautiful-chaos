@@ -29,6 +29,7 @@ The first calculator you open may take a little longer while the browser loads t
 
 - [Decision Lab](https://karaki93.github.io/beautiful-chaos/apps/decision-lab/) compares your options using the things that matter to you.
 - [Chance Lab](https://karaki93.github.io/beautiful-chaos/apps/chance-lab/) lets you flip a virtual coin in batches and compare the results with exact probabilities.
+- [Dice Odds](https://karaki93.github.io/beautiful-chaos/apps/dice-probability/) shows the chance of rolling your target face and lets you try fair or weighted dice.
 - [Probability Playground](https://karaki93.github.io/beautiful-chaos/apps/probability-playground/) shows how repeated random trials build a distribution.
 - [Random Walk](https://karaki93.github.io/beautiful-chaos/apps/random-walk/) lets you replay random paths and explore where they end.
 - [Cluster Quest](https://karaki93.github.io/beautiful-chaos/apps/cluster-quest/) challenges you to place cluster centers before revealing the generated groups.
@@ -47,6 +48,7 @@ The first calculator you open may take a little longer while the browser loads t
 - [Focus Sprint](https://karaki93.github.io/beautiful-chaos/apps/pomodoro/) plans focus and break intervals and runs a timer in your browser.
 - [Word & Character Counter](https://karaki93.github.io/beautiful-chaos/apps/word-counter/) counts words, characters and whitespace as you type or paste.
 - [Contrast Check](https://karaki93.github.io/beautiful-chaos/apps/contrast-ratio/) previews text and background colors and checks WCAG contrast targets.
+- [Shade Mixer](https://karaki93.github.io/beautiful-chaos/apps/color-shade/) blends a color with black or white and gives you the new hex and RGB values.
 
 - [Recipe Resizer](https://karaki93.github.io/beautiful-chaos/apps/recipe-scale/) scales an ingredient to a different number of servings.
 - [Deadline Planner](https://karaki93.github.io/beautiful-chaos/apps/deadline-capacity/) shows the daily pace needed to finish within the workdays you have.
@@ -54,6 +56,7 @@ The first calculator you open may take a little longer while the browser loads t
 - [Aspect Ratio](https://karaki93.github.io/beautiful-chaos/apps/aspect-fit/) finds a height for your target width and previews the shape.
 - [Bill Splitter](https://karaki93.github.io/beautiful-chaos/apps/split-bill/) divides a bill and tip into equal or weighted shares that add up to the cent.
 - [Tip & Total](https://karaki93.github.io/beautiful-chaos/apps/tip-total/) shows a live receipt as you adjust the tip percentage.
+- [Sale Price](https://karaki93.github.io/beautiful-chaos/apps/discount/) shows what you pay and save when you apply one discount or stack two.
 - [Unit Price Detective](https://karaki93.github.io/beautiful-chaos/apps/unit-price/) compares two prices using the same quantity.
 - [Work Hours](https://karaki93.github.io/beautiful-chaos/apps/work-time/) calculates work time after breaks, including overnight shifts.
 - [Change Compass](https://karaki93.github.io/beautiful-chaos/apps/percentage-change/) compares two values in units and percent. Swap them to see the return trip.
