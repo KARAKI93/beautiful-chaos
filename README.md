@@ -13,6 +13,8 @@ The first calculator you open may take a little longer while the browser loads t
 - [One-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/one-proportion-test/) compares a success rate with a target.
 - [Two-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-test/) compares two independent success rates.
 - [Chi-Square Independence Test](https://karaki93.github.io/beautiful-chaos/apps/chi-square-independence-test/) explores whether two categorical variables are associated and which counts differ from expectations.
+- [Fisher Exact Test](https://karaki93.github.io/beautiful-chaos/apps/fisher-exact-test/) compares yes/no outcomes in two independent groups and shows how the exact p-value is calculated.
+- [McNemar Test](https://karaki93.github.io/beautiful-chaos/apps/mcnemar-test/) checks whether the same people changed their answers more often in one direction than the other.
 - [Diagnostic Test Performance](https://karaki93.github.io/beautiful-chaos/apps/diagnostic-test-performance/) compares a binary test with a reference standard and explores how prevalence changes predictive values.
 - [Two-Sample Mean Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-sample-mean-power-planner/) helps plan sample size and power for comparing means.
 - [Two-Proportion Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-power-planner/) helps plan sample size and power for comparing rates.
@@ -57,6 +59,7 @@ The first calculator you open may take a little longer while the browser loads t
 - [Bill Splitter](https://karaki93.github.io/beautiful-chaos/apps/split-bill/) divides a bill and tip into equal or weighted shares that add up to the cent.
 - [Tip & Total](https://karaki93.github.io/beautiful-chaos/apps/tip-total/) shows a live receipt as you adjust the tip percentage.
 - [Sale Price](https://karaki93.github.io/beautiful-chaos/apps/discount/) shows what you pay and save when you apply one discount or stack two.
+- [Tax Tacker](https://karaki93.github.io/beautiful-chaos/apps/tax-added/) adds a sales tax rate you enter and breaks down the total into price and tax.
 - [Unit Price Detective](https://karaki93.github.io/beautiful-chaos/apps/unit-price/) compares two prices using the same quantity.
 - [Work Hours](https://karaki93.github.io/beautiful-chaos/apps/work-time/) calculates work time after breaks, including overnight shifts.
 - [Change Compass](https://karaki93.github.io/beautiful-chaos/apps/percentage-change/) compares two values in units and percent. Swap them to see the return trip.
