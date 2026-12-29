@@ -13,10 +13,14 @@ The first calculator you open may take a little longer while the browser loads t
 - [One-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/one-proportion-test/) compares a success rate with a target.
 - [Two-Proportion Test](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-test/) compares two independent success rates.
 - [Chi-Square Independence Test](https://karaki93.github.io/beautiful-chaos/apps/chi-square-independence-test/) explores whether two categorical variables are associated and which counts differ from expectations.
+- [Chi-Square Goodness-of-Fit Test](https://karaki93.github.io/beautiful-chaos/apps/chi-square-goodness-of-fit-test/) compares category counts with a pattern you specify.
 - [Fisher Exact Test](https://karaki93.github.io/beautiful-chaos/apps/fisher-exact-test/) compares yes/no outcomes in two independent groups and shows how the exact p-value is calculated.
 - [McNemar Test](https://karaki93.github.io/beautiful-chaos/apps/mcnemar-test/) checks whether the same people changed their answers more often in one direction than the other.
+- [Correlation Studio](https://karaki93.github.io/beautiful-chaos/apps/correlation-studio/) explores ranks and pairs, and shows how a relationship changes when you account for other variables.
 - [Diagnostic Test Performance](https://karaki93.github.io/beautiful-chaos/apps/diagnostic-test-performance/) compares a binary test with a reference standard and explores how prevalence changes predictive values.
 - [Two-Sample Mean Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-sample-mean-power-planner/) helps plan sample size and power for comparing means.
+- [Paired-Test Power Planner](https://karaki93.github.io/beautiful-chaos/apps/paired-test-power-planner/) estimates how many complete pairs you need to detect a change.
+- [Correlation Power Planner](https://karaki93.github.io/beautiful-chaos/apps/correlation-power-planner/) estimates how many observations you need to detect a Pearson correlation.
 - [Two-Proportion Power Planner](https://karaki93.github.io/beautiful-chaos/apps/two-proportion-power-planner/) helps plan sample size and power for comparing rates.
 
 ## Data and distributions
@@ -54,6 +58,7 @@ The first calculator you open may take a little longer while the browser loads t
 
 - [Recipe Resizer](https://karaki93.github.io/beautiful-chaos/apps/recipe-scale/) scales an ingredient to a different number of servings.
 - [Deadline Planner](https://karaki93.github.io/beautiful-chaos/apps/deadline-capacity/) shows the daily pace needed to finish within the workdays you have.
+- [Goal Thermometer](https://karaki93.github.io/beautiful-chaos/apps/goal-percent/) shows progress, what remains and how far you’ve gone past your goal.
 - [Date Distance](https://karaki93.github.io/beautiful-chaos/apps/days-apart/) counts calendar days, weekdays and weekend days in either direction, with the option to include both dates.
 - [Aspect Ratio](https://karaki93.github.io/beautiful-chaos/apps/aspect-fit/) finds a height for your target width and previews the shape.
 - [Bill Splitter](https://karaki93.github.io/beautiful-chaos/apps/split-bill/) divides a bill and tip into equal or weighted shares that add up to the cent.
@@ -65,6 +70,7 @@ The first calculator you open may take a little longer while the browser loads t
 - [Change Compass](https://karaki93.github.io/beautiful-chaos/apps/percentage-change/) compares two values in units and percent. Swap them to see the return trip.
 - [Meeting Cost](https://karaki93.github.io/beautiful-chaos/apps/meeting-burn/) estimates team time and cost for a meeting and lets you try shorter time slots.
 - [Download Time](https://karaki93.github.io/beautiful-chaos/apps/download-clock/) estimates time left using the file size, connection speed and percentage already downloaded.
+- [Storage Planner](https://karaki93.github.io/beautiful-chaos/apps/storage-days/) estimates how long free space will last at your current daily usage.
 
 ## Coming soon
 
